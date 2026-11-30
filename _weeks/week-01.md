@@ -15,7 +15,7 @@ maintenance:
 - lean-fundamentals
 - writing-reading-practice
 user_inputs:
-  literary_book: Adieu
+  literary_book: "The Anarchist Banker — Fernando Pessoa"
   finance_book: The Intelligent Investor
 quests:
 - domain: actuarial
@@ -79,10 +79,10 @@ quests:
 
 - domain: writing
   node: writing-reading-practice
-  task: 'Read Adieu from November 30 to December 6: one seventh of the story each day.
+  task: 'Read The Anarchist Banker by Fernando Pessoa from November 30 to December 6: one seventh of the story each day.
 
     '
-  task_fr: 'Lire Adieu du 30 novembre au 6 décembre : un septième du récit par jour.
+  task_fr: 'Lire Le Banquier anarchiste de Fernando Pessoa du 30 novembre au 6 décembre : un septième du récit par jour.
 
     '
 - domain: writing
@@ -111,10 +111,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 1/7 of Adieu. Target cumulative progress: 1/7 of the story; finish on December 6.
+    text: 'Read portion 1/7 of The Anarchist Banker. Target cumulative progress: 1/7 of the story; finish on December 6.
 
       '
-    text_fr: 'Lire la portion 1/7 de Adieu. Cible cumulée : 1/7 du roman ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 1/7 du Banquier anarchiste. Cible cumulée : 1/7 du récit ; terminer le 6 décembre.
 
       '
   - domain: writing
@@ -140,10 +140,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 2/7 of Adieu. Target cumulative progress: 2/7 of the story; finish on December 6.
+    text: 'Read portion 2/7 of The Anarchist Banker. Target cumulative progress: 2/7 of the story; finish on December 6.
 
       '
-    text_fr: 'Lire la portion 2/7 de Adieu. Cible cumulée : 2/7 du roman ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 2/7 du Banquier anarchiste. Cible cumulée : 2/7 du récit ; terminer le 6 décembre.
 
       '
   - domain: writing
@@ -169,10 +169,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 3/7 of Adieu. Target cumulative progress: 3/7 of the story; finish on December 6.
+    text: 'Read portion 3/7 of The Anarchist Banker. Target cumulative progress: 3/7 of the story; finish on December 6.
 
       '
-    text_fr: 'Lire la portion 3/7 de Adieu. Cible cumulée : 3/7 du roman ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 3/7 du Banquier anarchiste. Cible cumulée : 3/7 du récit ; terminer le 6 décembre.
 
       '
   - domain: writing
@@ -202,10 +202,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 4/7 of Adieu. Target cumulative progress: 4/7 of the story; finish on December 6.
+    text: 'Read portion 4/7 of The Anarchist Banker. Target cumulative progress: 4/7 of the story; finish on December 6.
 
       '
-    text_fr: 'Lire la portion 4/7 de Adieu. Cible cumulée : 4/7 du roman ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 4/7 du Banquier anarchiste. Cible cumulée : 4/7 du récit ; terminer le 6 décembre.
 
       '
   - domain: writing
@@ -231,10 +231,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 5/7 of Adieu. Target cumulative progress: 5/7 of the story; finish on December 6.
+    text: 'Read portion 5/7 of The Anarchist Banker. Target cumulative progress: 5/7 of the story; finish on December 6.
 
       '
-    text_fr: 'Lire la portion 5/7 de Adieu. Cible cumulée : 5/7 du roman ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 5/7 du Banquier anarchiste. Cible cumulée : 5/7 du récit ; terminer le 6 décembre.
 
       '
   - domain: writing
@@ -261,12 +261,12 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Optional, only if available; no catch-up required. Read portion 6/7 of Adieu. Target cumulative progress:
+    text: 'Optional, only if available; no catch-up required. Read portion 6/7 of The Anarchist Banker. Target cumulative progress:
       6/7 of the story; finish on December 6.
 
       '
-    text_fr: 'Facultatif, selon la disponibilité ; aucun rattrapage requis. Lire la portion 6/7 de Adieu. Cible
-      cumulée : 6/7 du roman ; terminer le 6 décembre.
+    text_fr: 'Facultatif, selon la disponibilité ; aucun rattrapage requis. Lire la portion 6/7 du Banquier anarchiste. Cible
+      cumulée : 6/7 du récit ; terminer le 6 décembre.
 
       '
   - domain: writing
@@ -305,10 +305,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 7/7 of Adieu. Target cumulative progress: 7/7 of the story; finish on December 6.
+    text: 'Read portion 7/7 of The Anarchist Banker. Target cumulative progress: 7/7 of the story; finish on December 6.
 
       '
-    text_fr: 'Lire la portion 7/7 de Adieu. Cible cumulée : 7/7 du roman ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 7/7 du Banquier anarchiste. Cible cumulée : 7/7 du récit ; terminer le 6 décembre.
 
       '
   - domain: writing
