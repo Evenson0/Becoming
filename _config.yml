@@ -1,0 +1,12 @@
+title: Becoming
+url: "https://evenson0.github.io"
+baseurl: "/Becoming"
+timezone: America/Toronto
+collections:
+  weeks:
+    output: false
+  reviews:
+    output: false
+exclude:
+  - README.md
+  - tests
