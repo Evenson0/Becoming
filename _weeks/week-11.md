@@ -17,10 +17,8 @@ maintenance:
 quests:
 - domain: actuarial
   node: actuarial-exam-1
-  task: Use light final review and sit Exam P on January 16, 2027. Record a short post-exam review without assuming
-    a result.
-  task_fr: Faire une révision finale légère et passer P le 16 janvier 2027. Rédiger un bref bilan sans supposer
-    le résultat.
+  task: 'Sit Exam P on January 16, 2027.'
+  task_fr: 'Passer l’examen P le 16 janvier 2027.'
 - domain: research
   node: research-program-interpretability
   task: Read Kuo and Lupton on explainability in insurance pricing and compare their framework with GLM, flexible
@@ -71,7 +69,7 @@ quests:
   - Strength schedule followed
   - Daily movement target pursued
   - Evening routine followed
-  - Recovery reviewed
+
   - Training volume not increased unnecessarily
   completion_fr:
   - Routine du matin suivie
@@ -89,8 +87,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60 min
-    text: Review the two remaining P weaknesses; no new chapter.
-    text_fr: Revoir les deux faiblesses P restantes ; aucun nouveau chapitre.
+    text: 'Complete a short P set; no new chapter.'
+    text_fr: 'Résoudre une courte série P sans nouveau chapitre.'
   - domain: research
     node: research-program-interpretability
     time: 30–45 min
@@ -119,8 +117,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 45–60 min
-    text: Reattempt recurring errors and review your formula notes.
-    text_fr: Refaire les erreurs récurrentes et revoir les fiches de formules.
+    text: 'Complete a short P set using syllabus formulas.'
+    text_fr: 'Résoudre une courte série P avec les formules du programme.'
   - domain: research
     node: research-program-interpretability
     time: 30–45 min
@@ -187,7 +185,7 @@ days:
     node: actuarial-exam-1
     time: 15 min
     text: Record a short P debrief without assuming a result.
-    text_fr: Noter un bref bilan P sans supposer le résultat.
+    text_fr: 'Consulter le résultat officiel de P lorsqu’il est disponible.'
   - domain: research
     node: research-program-interpretability
     time: 45–60 min
@@ -201,22 +199,14 @@ days:
   - domain: physical
     node: physical-training-consistency
     time: 15 min
-    text: Review physical consistency and recovery alongside the final P review.
-    text_fr: Revoir la régularité physique et la récupération parallèlement à la révision finale de P.
+    text: 'Complete an appropriate recovery session.'
+    text_fr: 'Faire une séance de récupération adaptée.'
   - time: 15–20 min
-    text: Complete the Becoming weekly review and prepare Week 12.
-    text_fr: Compléter la revue hebdomadaire Becoming et préparer la semaine 12.
+    text: 'Choose the next three actions in the plan.'
+    text_fr: 'Choisir les trois prochaines actions dans le planning.'
 completed: []
 ---
 
 ## Weekly Review
 
 ### Progress
-
-### Bottleneck
-
-### Discovery
-
-### Adjustment
-
-### Roadmap Change

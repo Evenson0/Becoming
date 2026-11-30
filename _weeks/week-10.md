@@ -17,18 +17,16 @@ maintenance:
 quests:
 - domain: actuarial
   node: actuarial-exam-1
-  task: 'Exam P priority: Exam simulations, detailed corrections and final weak areas. Correct each set and update
-    the error log.'
-  task_fr: 'Priorité P : Simulations d’examen, corrections détaillées et dernières faiblesses. Corriger chaque série
-    et mettre à jour le journal d’erreurs.'
+  task: 'Complete P practice sets: Timed exam simulations and mixed practice.'
+  task_fr: 'Résoudre des séries P : Simulations d’examen et exercices mixtes chronométrés.'
   completion:
   - Complete focused and cumulative practice
-  - Correct errors and reattempt them without solutions
-  - Review the week and select the next weak areas
+
+
   completion_fr:
   - Compléter des exercices ciblés et cumulatifs
-  - Corriger les erreurs et refaire les exercices sans solution
-  - Faire le bilan et choisir les prochaines faiblesses à travailler
+
+
 - domain: research
   node: research-pricing-flexible-models
   task: Build a small reproducible comparison between a GLM and a more flexible additive model, and include ANAM
@@ -80,13 +78,13 @@ quests:
   - Maintain normal strength schedule
   - Continue daily movement target
   - Maintain normal evening routine
-  - Review recovery during P preparation
+
   completion_fr:
   - Maintenir la routine normale du matin
   - Maintenir le programme normal de musculation
   - Poursuivre l'objectif de mouvement quotidien
   - Maintenir la routine normale du soir
-  - Revoir la récupération pendant la préparation P
+
 days:
 - date: 2027-01-04
   weekday: monday
@@ -96,10 +94,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Review the prior error log and work on the first priority. Exam simulations, detailed corrections and
-      final weak areas.
-    text_fr: Revoir le journal d’erreurs et travailler la première priorité. Simulations d’examen, corrections détaillées
-      et dernières faiblesses.
+    text: 'Solve one P practice set: Timed exam simulations and mixed practice.'
+    text_fr: 'Résoudre une série P : Simulations d’examen et exercices mixtes chronométrés.'
   - time: 15 min
     text: Define the main P objective for the period leading to the January 16 exam.
     text_fr: Définir l'objectif principal P pour la période menant à l'examen du 16 janvier.
@@ -111,10 +107,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: Exam simulations, detailed
-      corrections and final weak areas.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Simulations
-      d’examen, corrections détaillées et dernières faiblesses.'
+    text: 'Solve one P practice set: Timed exam simulations and mixed practice.'
+    text_fr: 'Résoudre une série P : Simulations d’examen et exercices mixtes chronométrés.'
 - date: 2027-01-06
   weekday: wednesday
   title: Actuarial focus · Wednesday
@@ -128,8 +122,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 30 min
-    text: Reattempt prior errors without looking at solutions.
-    text_fr: Refaire les erreurs antérieures sans consulter les solutions.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-literary-essay
     time: 30 min
@@ -143,10 +137,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: Exam simulations, detailed
-      corrections and final weak areas.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Simulations
-      d’examen, corrections détaillées et dernières faiblesses.'
+    text: 'Solve one P practice set: Timed exam simulations and mixed practice.'
+    text_fr: 'Résoudre une série P : Simulations d’examen et exercices mixtes chronométrés.'
   - domain: research
     node: research-pricing-flexible-models
     time: 45–60 min
@@ -165,8 +157,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Work on the weakest P topic and write a short explanation of the recurring mistakes.
-    text_fr: Travailler le thème P le plus faible et expliquer brièvement les erreurs récurrentes.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-pricing-flexible-models
     time: 45–60 min
@@ -180,8 +172,7 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: One full mock / Une simulation complète
-    text: Complete a full timed P mock exam using the duration and rules in your exam materials. Reserve corrections
-      for Sunday.
+    text: 'Complete a full timed P mock exam.'
     text_fr: Faire une simulation P complète chronométrée selon la durée et les règles de tes documents d’examen.
       Réserver la correction au dimanche.
   - domain: english
@@ -197,9 +188,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 90 min
-    text: Correct Saturday’s work, reattempt missed problems and update the P error log.
-    text_fr: Corriger le travail du samedi, refaire les exercices manqués et mettre à jour le journal d’erreurs
-      P.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-pricing-flexible-models
     time: 60 min
@@ -216,22 +206,14 @@ days:
   - domain: physical
     node: physical-training-consistency
     time: 15 min
-    text: Review physical consistency and recovery alongside P preparation.
-    text_fr: Revoir la régularité physique et la récupération pendant la préparation P.
+    text: 'Complete an appropriate recovery session.'
+    text_fr: 'Faire une séance de récupération adaptée.'
   - time: 15–20 min
-    text: Complete the Becoming weekly review and prepare Week 11.
-    text_fr: Compléter la revue hebdomadaire Becoming et préparer la semaine 11.
+    text: 'Choose the next three actions in the plan.'
+    text_fr: 'Choisir les trois prochaines actions dans le planning.'
 completed: []
 ---
 
 ## Weekly Review
 
 ### Progress
-
-### Bottleneck
-
-### Discovery
-
-### Adjustment
-
-### Roadmap Change

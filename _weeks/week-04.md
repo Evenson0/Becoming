@@ -19,18 +19,16 @@ user_inputs:
 quests:
 - domain: actuarial
   node: actuarial-exam-1
-  task: 'Exam P priority: Mixed probability problems, solution selection and time management. Correct each set and
-    update the error log.'
-  task_fr: 'Priorité P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps. Corriger chaque
-    série et mettre à jour le journal d’erreurs.'
+  task: 'Complete P practice sets: Mixed probability problems, solution selection and time management.'
+  task_fr: 'Résoudre des séries P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps.'
   completion:
   - Complete focused and cumulative practice
-  - Correct errors and reattempt them without solutions
-  - Review the week and select the next weak areas
+
+
   completion_fr:
   - Compléter des exercices ciblés et cumulatifs
-  - Corriger les erreurs et refaire les exercices sans solution
-  - Faire le bilan et choisir les prochaines faiblesses à travailler
+
+
 - domain: research
   node: research-actuarial-glm-reproduction
   task: 'Optional: Finish Goldburd pages 86–104 and build the first complete reproducible version of the insurance
@@ -103,7 +101,7 @@ quests:
   - Strength schedule followed
   - Daily movement target pursued
   - Evening routine followed consistently
-  - Recovery reviewed
+
   - No unnecessary increase in training volume
   completion_fr:
   - Routine du matin suivie régulièrement
@@ -121,10 +119,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Review the prior error log and work on the first priority. Mixed probability problems, solution selection
-      and time management.
-    text_fr: Revoir le journal d’erreurs et travailler la première priorité. Problèmes mixtes de probabilités, choix
-      des méthodes et gestion du temps.
+    text: 'Solve one P practice set: Mixed probability problems, solution selection and time management.'
+    text_fr: 'Résoudre une série P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 30–45 min
@@ -155,10 +151,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: Mixed probability problems,
-      solution selection and time management.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Problèmes
-      mixtes de probabilités, choix des méthodes et gestion du temps.'
+    text: 'Solve one P practice set: Mixed probability problems, solution selection and time management.'
+    text_fr: 'Résoudre une série P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 30–45 min
@@ -192,8 +186,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 30 min
-    text: Reattempt prior errors without looking at solutions.
-    text_fr: Refaire les erreurs antérieures sans consulter les solutions.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 20–30 min
@@ -213,10 +207,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: Mixed probability problems,
-      solution selection and time management.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Problèmes
-      mixtes de probabilités, choix des méthodes et gestion du temps.'
+    text: 'Solve one P practice set: Mixed probability problems, solution selection and time management.'
+    text_fr: 'Résoudre une série P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 60–75 min
@@ -246,8 +238,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Work on the weakest P topic and write a short explanation of the recurring mistakes.
-    text_fr: Travailler le thème P le plus faible et expliquer brièvement les erreurs récurrentes.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 45–60 min
@@ -266,8 +258,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 75–90 min
-    text: Complete a timed mixed P set and record uncertain answers as well as errors.
-    text_fr: Faire une série P mixte chronométrée et noter les réponses incertaines ainsi que les erreurs.
+    text: 'Complete a timed mixed P set.'
+    text_fr: 'Faire une série P mixte chronométrée.'
 - date: 2026-12-27
   weekday: sunday
   title: Actuarial focus · Sunday
@@ -276,20 +268,11 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 90 min
-    text: Correct Saturday’s work, reattempt missed problems and update the P error log.
-    text_fr: Corriger le travail du samedi, refaire les exercices manqués et mettre à jour le journal d’erreurs
-      P.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
 completed: []
 ---
 
 ## Weekly Review
 
 ### Progress
-
-### Bottleneck
-
-### Discovery
-
-### Adjustment
-
-### Roadmap Change

@@ -20,18 +20,16 @@ user_inputs:
 quests:
 - domain: actuarial
   node: actuarial-exam-1
-  task: 'Exam P priority: Continuous random variables, densities, distribution functions, uniform, exponential and
-    normal distributions. Correct each set and update the error log.'
-  task_fr: 'Priorité P : Variables continues, densités, fonctions de répartition, lois uniforme, exponentielle et
-    normale. Corriger chaque série et mettre à jour le journal d’erreurs.'
+  task: 'Complete P practice sets: Continuous random variables, densities, distribution functions, uniform, exponential and normal distributions.'
+  task_fr: 'Résoudre des séries P : Variables aléatoires continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
   completion:
   - Complete focused and cumulative practice
-  - Correct errors and reattempt them without solutions
-  - Review the week and select the next weak areas
+
+
   completion_fr:
   - Compléter des exercices ciblés et cumulatifs
-  - Corriger les erreurs et refaire les exercices sans solution
-  - Faire le bilan et choisir les prochaines faiblesses à travailler
+
+
 - domain: research
   node: research-actuarial-glm-workflow
   task: 'Read Goldburd pages 31–42 and design the workflow for a future public-data insurance GLM reproduction.
@@ -132,10 +130,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Review the prior error log and work on the first priority. Continuous random variables, densities, distribution
-      functions, uniform, exponential and normal distributions.
-    text_fr: Revoir le journal d’erreurs et travailler la première priorité. Variables continues, densités, fonctions
-      de répartition, lois uniforme, exponentielle et normale.
+    text: 'Solve one P practice set: Continuous random variables, densities, distribution functions, uniform, exponential and normal distributions.'
+    text_fr: 'Résoudre une série P : Variables aléatoires continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 30–45 min
@@ -178,10 +174,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: Continuous random variables,
-      densities, distribution functions, uniform, exponential and normal distributions.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Variables
-      continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
+    text: 'Solve one P practice set: Continuous random variables, densities, distribution functions, uniform, exponential and normal distributions.'
+    text_fr: 'Résoudre une série P : Variables aléatoires continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 30–45 min
@@ -221,8 +215,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 30 min
-    text: Reattempt prior errors without looking at solutions.
-    text_fr: Refaire les erreurs antérieures sans consulter les solutions.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-literary-note
     time: 25–30 min
@@ -252,10 +246,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: Continuous random variables,
-      densities, distribution functions, uniform, exponential and normal distributions.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Variables
-      continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
+    text: 'Solve one P practice set: Continuous random variables, densities, distribution functions, uniform, exponential and normal distributions.'
+    text_fr: 'Résoudre une série P : Variables aléatoires continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 45–60 min
@@ -294,8 +286,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Work on the weakest P topic and write a short explanation of the recurring mistakes.
-    text_fr: Travailler le thème P le plus faible et expliquer brièvement les erreurs récurrentes.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 45 min
@@ -334,8 +326,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 75–90 min
-    text: Complete a timed mixed P set and record uncertain answers as well as errors.
-    text_fr: Faire une série P mixte chronométrée et noter les réponses incertaines ainsi que les erreurs.
+    text: 'Complete a timed mixed P set.'
+    text_fr: 'Faire une série P mixte chronométrée.'
   - domain: english
     node: english-conversation-practice
     time: 60 min
@@ -369,9 +361,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 90 min
-    text: Correct Saturday’s work, reattempt missed problems and update the P error log.
-    text_fr: Corriger le travail du samedi, refaire les exercices manqués et mettre à jour le journal d’erreurs
-      P.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 45–60 min
@@ -388,8 +379,8 @@ days:
     text: Revise the 300–500 word literary note.
     text_fr: Réviser la note littéraire de 300 à 500 mots.
   - time: 15–20 min
-    text: Complete the Becoming weekly review and prepare Week 03.
-    text_fr: Compléter la revue hebdomadaire Becoming et préparer la semaine 03.
+    text: 'Choose the next three actions in the plan.'
+    text_fr: 'Choisir les trois prochaines actions dans le planning.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -412,11 +403,3 @@ completed: []
 ## Weekly Review
 
 ### Progress
-
-### Bottleneck
-
-### Discovery
-
-### Adjustment
-
-### Roadmap Change

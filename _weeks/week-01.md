@@ -1,6 +1,6 @@
 ---
-title: P Diagnostic · Insurance GLM · Physical System
-title_fr: Diagnostic P · GLM en assurance · Système physique
+title: P Practice · Insurance GLM · Physical System
+title_fr: Pratique P · GLM en assurance · Système physique
 cycle: foundations-01
 cycle_week: 1
 start_date: 2026-11-30
@@ -20,18 +20,16 @@ user_inputs:
 quests:
 - domain: actuarial
   node: actuarial-exam-1
-  task: 'Exam P priority: General probability, counting, conditional probability and independence. Correct each
-    set and update the error log.'
-  task_fr: 'Priorité P : Probabilité générale, dénombrement, probabilités conditionnelles et indépendance. Corriger
-    chaque série et mettre à jour le journal d’erreurs.'
+  task: 'Complete P practice sets: General probability, counting, conditional probability and independence.'
+  task_fr: 'Résoudre des séries P : Probabilités générales, dénombrement, probabilités conditionnelles et indépendance.'
   completion:
   - Complete focused and cumulative practice
-  - Correct errors and reattempt them without solutions
-  - Review the week and select the next weak areas
+
+
   completion_fr:
   - Compléter des exercices ciblés et cumulatifs
-  - Corriger les erreurs et refaire les exercices sans solution
-  - Faire le bilan et choisir les prochaines faiblesses à travailler
+
+
 - domain: research
   node: research-actuarial-glm-tweedie
   task: Read Goldburd pages 1–15 and write one page explaining the structure of an insurance GLM.
@@ -72,13 +70,13 @@ quests:
   - Strength-training schedule followed
   - Daily movement target pursued
   - Evening routine used consistently
-  - Weekly physical process reviewed
+
   completion_fr:
   - Routine du matin suivie régulièrement
   - Programme de musculation suivi
   - Objectif de mouvement quotidien poursuivi
   - Routine du soir suivie régulièrement
-  - Processus physique de la semaine revu
+
 - domain: writing
   node: writing-reading-practice
   task: 'Read Adieu from November 30 to December 6: one seventh of the story each day.
@@ -106,18 +104,16 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Complete a mixed P diagnostic and identify three weaknesses. General probability, counting, conditional
-      probability and independence.
-    text_fr: Faire un diagnostic mixte P et identifier trois faiblesses. Probabilité générale, dénombrement, probabilités
-      conditionnelles et indépendance.
+    text: 'Solve one P practice set: General probability, counting, conditional probability and independence.'
+    text_fr: 'Résoudre une série P : Probabilités générales, dénombrement, probabilités conditionnelles et indépendance.'
   - domain: research
     node: research-actuarial-glm-tweedie
     time: 30–45 min
     text: Read Goldburd pages 1–5.
     text_fr: Lire les pages 1 à 5 de Goldburd.
   - time: 15 min
-    text: Review the Becoming week and identify the three most important outcomes.
-    text_fr: Revoir la semaine Becoming et identifier les trois résultats les plus importants.
+    text: 'Choose the next three actions in the plan.'
+    text_fr: 'Choisir les trois prochaines actions dans le planning.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -146,10 +142,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: General probability, counting,
-      conditional probability and independence.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Probabilité
-      générale, dénombrement, probabilités conditionnelles et indépendance.'
+    text: 'Solve one P practice set: General probability, counting, conditional probability and independence.'
+    text_fr: 'Résoudre une série P : Probabilités générales, dénombrement, probabilités conditionnelles et indépendance.'
   - domain: research
     node: research-actuarial-glm-tweedie
     time: 30–45 min
@@ -188,8 +182,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 30 min
-    text: Reattempt prior errors without looking at solutions.
-    text_fr: Refaire les erreurs antérieures sans consulter les solutions.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -218,10 +212,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: General probability, counting,
-      conditional probability and independence.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Probabilité
-      générale, dénombrement, probabilités conditionnelles et indépendance.'
+    text: 'Solve one P practice set: General probability, counting, conditional probability and independence.'
+    text_fr: 'Résoudre une série P : Probabilités générales, dénombrement, probabilités conditionnelles et indépendance.'
   - domain: research
     node: research-actuarial-glm-tweedie
     time: 30–45 min
@@ -259,8 +251,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Work on the weakest P topic and write a short explanation of the recurring mistakes.
-    text_fr: Travailler le thème P le plus faible et expliquer brièvement les erreurs récurrentes.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-tweedie
     time: 45–60 min
@@ -294,10 +286,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 75–90 min
-    text: Optional, only if available; no catch-up required. Complete a timed mixed P set and record uncertain answers
-      as well as errors.
-    text_fr: Facultatif, selon la disponibilité ; aucun rattrapage requis. Faire une série P mixte chronométrée
-      et noter les réponses incertaines ainsi que les erreurs.
+    text: 'Optional: Complete a timed mixed P set.'
+    text_fr: 'Facultatif : Faire une série P mixte chronométrée.'
   - domain: english
     node: english-conversation-practice
     time: 60 min
@@ -328,15 +318,14 @@ days:
       '
 - date: 2026-12-06
   weekday: sunday
-  title: Consolidate and review
-  title_fr: Consolider et revoir
+  title: Complete the week
+  title_fr: Terminer la semaine
   tasks:
   - domain: actuarial
     node: actuarial-exam-1
     time: 90 min
-    text: Correct Saturday’s work, reattempt missed problems and update the P error log.
-    text_fr: Corriger le travail du samedi, refaire les exercices manqués et mettre à jour le journal d’erreurs
-      P.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     time: 45–60 min
     text: Complete FUN MOOC Machine Learning in Python session 2.
@@ -353,8 +342,8 @@ days:
     text_fr: Installer Lean 4, revoir les expressions et types de base et ajouter un petit théorème entièrement
       compris.
   - time: 15–20 min
-    text: Complete the Becoming weekly review and prepare Week 02.
-    text_fr: Compléter la revue hebdomadaire Becoming et préparer la semaine 02.
+    text: 'Choose the next three actions in the plan.'
+    text_fr: 'Choisir les trois prochaines actions dans le planning.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -381,11 +370,3 @@ completed: []
 ## Weekly Review
 
 ### Progress
-
-### Bottleneck
-
-### Discovery
-
-### Adjustment
-
-### Roadmap Change

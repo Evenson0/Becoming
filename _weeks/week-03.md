@@ -20,18 +20,16 @@ user_inputs:
 quests:
 - domain: actuarial
   node: actuarial-exam-1
-  task: 'Exam P priority: Transformations, sums of random variables and probability applications. Correct each set
-    and update the error log.'
-  task_fr: 'Priorité P : Transformations, sommes de variables aléatoires et applications des probabilités. Corriger
-    chaque série et mettre à jour le journal d’erreurs.'
+  task: 'Complete P practice sets: Transformations, sums of random variables and probability applications.'
+  task_fr: 'Résoudre des séries P : Transformations, sommes de variables aléatoires et applications des probabilités.'
   completion:
   - Complete focused and cumulative practice
-  - Correct errors and reattempt them without solutions
-  - Review the week and select the next weak areas
+
+
   completion_fr:
   - Compléter des exercices ciblés et cumulatifs
-  - Corriger les erreurs et refaire les exercices sans solution
-  - Faire le bilan et choisir les prochaines faiblesses à travailler
+
+
 - domain: research
   node: research-actuarial-glm-refinement
   task: 'Read Goldburd pages 62–74 and summarize model fit, model comparison, residual analysis, and stability.
@@ -83,7 +81,7 @@ quests:
   - Strength schedule followed
   - Daily movement target pursued
   - Evening routine followed consistently
-  - Fatigue and recovery reviewed
+
   - Adjustments made only if genuinely necessary
   completion_fr:
   - Routine du matin suivie régulièrement
@@ -113,10 +111,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Review the prior error log and work on the first priority. Transformations, sums of random variables and
-      probability applications.
-    text_fr: Revoir le journal d’erreurs et travailler la première priorité. Transformations, sommes de variables
-      aléatoires et applications des probabilités.
+    text: 'Solve one P practice set: Transformations, sums of random variables and probability applications.'
+    text_fr: 'Résoudre une série P : Transformations, sommes de variables aléatoires et applications des probabilités.'
   - domain: research
     node: research-actuarial-glm-refinement
     time: 30–45 min
@@ -145,10 +141,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: Transformations, sums of
-      random variables and probability applications.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Transformations,
-      sommes de variables aléatoires et applications des probabilités.'
+    text: 'Solve one P practice set: Transformations, sums of random variables and probability applications.'
+    text_fr: 'Résoudre une série P : Transformations, sommes de variables aléatoires et applications des probabilités.'
   - domain: research
     node: research-actuarial-glm-refinement
     time: 30–45 min
@@ -178,8 +172,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 30 min
-    text: Reattempt prior errors without looking at solutions.
-    text_fr: Refaire les erreurs antérieures sans consulter les solutions.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -199,10 +193,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: 'Solve focused P problems, explain the method and correct all errors. Topic: Transformations, sums of
-      random variables and probability applications.'
-    text_fr: 'Résoudre des exercices P ciblés, expliquer la méthode et corriger toutes les erreurs. Thème : Transformations,
-      sommes de variables aléatoires et applications des probabilités.'
+    text: 'Solve one P practice set: Transformations, sums of random variables and probability applications.'
+    text_fr: 'Résoudre une série P : Transformations, sommes de variables aléatoires et applications des probabilités.'
   - domain: research
     node: research-actuarial-glm-refinement
     time: 30–45 min
@@ -225,8 +217,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 60–90 min
-    text: Work on the weakest P topic and write a short explanation of the recurring mistakes.
-    text_fr: Travailler le thème P le plus faible et expliquer brièvement les erreurs récurrentes.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-refinement
     time: 45–60 min
@@ -244,8 +236,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 75–90 min
-    text: Complete a timed mixed P set and record uncertain answers as well as errors.
-    text_fr: Faire une série P mixte chronométrée et noter les réponses incertaines ainsi que les erreurs.
+    text: 'Complete a timed mixed P set.'
+    text_fr: 'Faire une série P mixte chronométrée.'
   - domain: english
     node: english-conversation-practice
     time: 60 min
@@ -263,9 +255,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 90 min
-    text: Correct Saturday’s work, reattempt missed problems and update the P error log.
-    text_fr: Corriger le travail du samedi, refaire les exercices manqués et mettre à jour le journal d’erreurs
-      P.
+    text: 'Complete a new P practice set without consulting solutions.'
+    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-refinement
     time: 45 min
@@ -279,26 +270,18 @@ days:
   - domain: physical
     node: physical-training-consistency
     time: 15 min
-    text: 'Review recovery, fatigue, and whether the physical protocol remains sustainable.
+    text: 'Complete an appropriate recovery session.'
 
       '
-    text_fr: 'Revoir la récupération, la fatigue et vérifier si le protocole physique reste soutenable.
+    text_fr: 'Faire une séance de récupération adaptée.'
 
       '
   - time: 15–20 min
-    text: Complete the Becoming weekly review and prepare Week 04.
-    text_fr: Compléter la revue hebdomadaire Becoming et préparer la semaine 04.
+    text: 'Choose the next three actions in the plan.'
+    text_fr: 'Choisir les trois prochaines actions dans le planning.'
 completed: []
 ---
 
 ## Weekly Review
 
 ### Progress
-
-### Bottleneck
-
-### Discovery
-
-### Adjustment
-
-### Roadmap Change

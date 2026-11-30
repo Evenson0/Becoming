@@ -1,6 +1,6 @@
 ---
-title: P Post-exam Review · Fairness in P&C Pricing
-title_fr: Bilan après P · Équité en tarification IARD
+title: P Next Steps · Fairness in P&C Pricing
+title_fr: Suite après P · Équité en tarification IARD
 cycle: superseded-foundations-plan
 cycle_week: 12
 start_date: 2027-01-18
@@ -17,10 +17,8 @@ maintenance:
 quests:
 - domain: actuarial
   node: actuarial-exam-1
-  task: Review the P preparation and record the result only if received. Decide the next steps from the actual outcome;
-    no automatic FM restart.
-  task_fr: Faire le bilan de la préparation P et noter le résultat seulement s’il est reçu. Décider de la suite
-    selon le résultat réel ; aucune reprise automatique de FM.
+  task: 'Check the official Exam P result when available.'
+  task_fr: 'Consulter le résultat officiel de P lorsqu’il est disponible.'
 - domain: research
   node: research-actuarial-calibration-fairness
   task: Read one serious paper on performance, calibration, or fairness in non-life insurance pricing and use it
@@ -57,10 +55,8 @@ quests:
     et passer à la suite.
 - domain: lean
   node: lean-contribution-discussion
-  task: Review the small contribution candidate, explain it in your own words, and prepare a first contribution
-    only if the change is genuinely understood and useful.
-  task_fr: Revoir la petite contribution envisagée, l'expliquer avec ses propres mots et préparer une première contribution
-    uniquement si le changement est réellement compris et utile.
+  task: 'Prepare a small Lean contribution that compiles and can be submitted.'
+  task_fr: 'Préparer une petite contribution Lean qui compile et peut être soumise.'
 - domain: english
   node: english-conversation-practice
   task: Present the current P&C pricing research direction in English and respond to technical and critical follow-up
@@ -69,29 +65,28 @@ quests:
     techniques et critiques.
 - domain: physical
   node: physical-training-consistency
-  task: Complete the week normally and perform a twelve-week review of physical consistency, recovery, and sustainability.
-  task_fr: Compléter la semaine normalement et effectuer une revue des douze semaines de régularité physique, de
-    récupération et de soutenabilité.
+  task: 'Complete scheduled training and recovery sessions.'
+  task_fr: 'Réaliser les séances prévues et les temps de récupération.'
   completion:
   - Morning routine maintained
   - Strength schedule maintained
   - Daily movement target pursued
   - Evening routine maintained
-  - Review twelve weeks of consistency
-  - Identify what worked
-  - Identify what repeatedly failed
-  - Keep effective parts of the protocol
-  - Change only what evidence suggests should change
+
+
+
+
+
   completion_fr:
   - Routine du matin maintenue
   - Programme de musculation maintenu
   - Objectif de mouvement quotidien poursuivi
   - Routine du soir maintenue
-  - Revoir les douze semaines de régularité
-  - Identifier ce qui a fonctionné
-  - Identifier ce qui a échoué de façon répétée
-  - Conserver les parties efficaces du protocole
-  - Modifier uniquement ce que les observations justifient
+
+
+
+
+
 days:
 - date: 2027-01-18
   weekday: monday
@@ -101,10 +96,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 20 min
-    text: Summarize what worked in P preparation and archive the error log. Record any received result accurately;
-      choose next steps at the cycle review.
-    text_fr: Résumer ce qui a fonctionné dans la préparation P et archiver le journal d’erreurs. Noter fidèlement
-      tout résultat reçu ; choisir la suite à la revue du cycle.
+    text: 'Check the official Exam P result when available.'
+    text_fr: 'Consulter le résultat officiel de P lorsqu’il est disponible.'
   - domain: research
     node: research-actuarial-calibration-fairness
     time: 30–45 min
@@ -140,10 +133,8 @@ days:
   - domain: lean
     node: lean-contribution-discussion
     time: 30–45 min
-    text: Explain the potential contribution in your own words and verify that you you understand the relevant code
-      or theorem.
-    text_fr: Expliquer la contribution potentielle avec ses propres mots et vérifier que le code ou le théorème
-      concerné est bien compris.
+    text: 'Prepare a small Lean contribution that compiles and can be submitted.'
+    text_fr: 'Préparer une petite contribution Lean qui compile et peut être soumise.'
 - date: 2027-01-22
   weekday: friday
   title: Actuarial focus · Friday
@@ -179,10 +170,8 @@ days:
   - domain: actuarial
     node: actuarial-exam-1
     time: 20 min
-    text: Summarize what worked in P preparation and archive the error log. Record any received result accurately;
-      choose next steps at the cycle review.
-    text_fr: Résumer ce qui a fonctionné dans la préparation P et archiver le journal d’erreurs. Noter fidèlement
-      tout résultat reçu ; choisir la suite à la revue du cycle.
+    text: 'Check the official Exam P result when available.'
+    text_fr: 'Consulter le résultat officiel de P lorsqu’il est disponible.'
   - domain: research
     node: research-actuarial-calibration-fairness
     time: 60 min
@@ -200,25 +189,14 @@ days:
   - domain: physical
     node: physical-training-consistency
     time: 20 min
-    text: Review twelve weeks of physical consistency, recovery, and sustainability and decide what should remain
-      unchanged.
-    text_fr: Revoir les douze semaines de régularité physique, de récupération et de soutenabilité et décider ce
-      qui doit rester inchangé.
+    text: 'Complete an appropriate recovery session.'
+    text_fr: 'Faire une séance de récupération adaptée.'
   - time: 30 min
-    text: Complete the full Becoming cycle review and define the evidence-based priorities for the next cycle.
-    text_fr: Compléter la revue complète du cycle Becoming et définir les priorités de la prochaine phase à partir
-      des résultats observés.
+    text: 'Choose the next three actions in the plan.'
+    text_fr: 'Choisir les trois prochaines actions dans le planning.'
 completed: []
 ---
 
 ## Weekly Review
 
 ### Progress
-
-### Bottleneck
-
-### Discovery
-
-### Adjustment
-
-### Roadmap Change
