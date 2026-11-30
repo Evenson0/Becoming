@@ -107,16 +107,8 @@ quests:
   - Problèmes de récupération notés s'ils apparaissent
 - domain: writing
   node: writing-reading-practice
-  task: 'Read portions 15–21 of 31 equal page portions of The Intelligent Investor. Start November 30 and finish
-    December 2, including the commentary and appendices you intend to read. Divide the chosen page range into 31;
-    take brief notes within the reading session.
-
-    '
-  task_fr: 'Lire les portions 15 à 21 sur 31 portions égales de L’Investisseur intelligent. Commencer le 30 novembre
-    et terminer le 2 décembre, commentaires et annexes à lire compris. Diviser la plage de pages choisie par 31
-    ; intégrer les notes brèves à la lecture.
-
-    '
+  task: 'Read portions 8–14 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
+  task_fr: 'Lire les portions 8 à 14 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
 - domain: writing
   node: writing-reading-practice
   task: Read Facino Cane during the week, dividing the book into seven daily portions.
@@ -153,14 +145,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 15/31 of The Intelligent Investor; cumulative target 15/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 15/31 de L’Investisseur intelligent ; cible cumulée 15/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 8/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 8/31 de L’Investisseur intelligent.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -189,14 +175,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 16/31 of The Intelligent Investor; cumulative target 16/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 16/31 de L’Investisseur intelligent ; cible cumulée 16/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 9/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 9/31 de L’Investisseur intelligent.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -225,14 +205,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 17/31 of The Intelligent Investor; cumulative target 17/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 17/31 de L’Investisseur intelligent ; cible cumulée 17/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 10/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 10/31 de L’Investisseur intelligent.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -265,14 +239,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 18/31 of The Intelligent Investor; cumulative target 18/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 18/31 de L’Investisseur intelligent ; cible cumulée 18/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 11/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 11/31 de L’Investisseur intelligent.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -305,14 +273,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 19/31 of The Intelligent Investor; cumulative target 19/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 19/31 de L’Investisseur intelligent ; cible cumulée 19/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 12/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 12/31 de L’Investisseur intelligent.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -340,14 +302,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 20/31 of The Intelligent Investor; cumulative target 20/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 20/31 de L’Investisseur intelligent ; cible cumulée 20/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 13/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 13/31 de L’Investisseur intelligent.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
@@ -384,19 +340,14 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 21/31 of The Intelligent Investor; cumulative target 21/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 21/31 de L’Investisseur intelligent ; cible cumulée 21/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 14/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 14/31 de L’Investisseur intelligent.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
     text: Read portion 7/7 of Facino Cane.
     text_fr: Lire la portion 7/7 de Facino Cane.
+
 completed: []
 ---
 

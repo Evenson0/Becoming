@@ -110,6 +110,10 @@ quests:
   - Routine du soir suivie régulièrement
   - Récupération revue
   - Aucune augmentation inutile du volume d'entraînement
+- domain: writing
+  node: writing-reading-practice
+  task: 'Read portions 22–28 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
+  task_fr: 'Lire les portions 22 à 28 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
 days:
 - date: 2026-12-21
   weekday: monday
@@ -143,6 +147,11 @@ days:
       ou poursuivre si le livre n’est pas terminé.
 
       '
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 22/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 22/31 de L’Investisseur intelligent.'
 - date: 2026-12-22
   weekday: tuesday
   title: Actuarial focus · Tuesday
@@ -173,6 +182,11 @@ days:
     text_fr: 'Facultatif, uniquement si la préparation P est à jour : Poursuivre la lecture littéraire.
 
       '
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 23/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 23/31 de L’Investisseur intelligent.'
 - date: 2026-12-23
   weekday: wednesday
   title: Actuarial focus · Wednesday
@@ -199,6 +213,11 @@ days:
       les prédicteurs de la reproduction GLM.
 
       '
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 24/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 24/31 de L’Investisseur intelligent.'
 - date: 2026-12-24
   weekday: thursday
   title: Actuarial focus · Thursday
@@ -230,6 +249,11 @@ days:
       Lean.
 
       '
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 25/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 25/31 de L’Investisseur intelligent.'
 - date: 2026-12-25
   weekday: friday
   title: Actuarial focus · Friday
@@ -250,6 +274,11 @@ days:
       la validation du modèle.
 
       '
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 26/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 26/31 de L’Investisseur intelligent.'
 - date: 2026-12-26
   weekday: saturday
   title: Actuarial focus · Saturday
@@ -260,6 +289,11 @@ days:
     time: 75–90 min
     text: 'Complete a timed mixed P set.'
     text_fr: 'Faire une série P mixte chronométrée.'
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 27/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 27/31 de L’Investisseur intelligent.'
 - date: 2026-12-27
   weekday: sunday
   title: Actuarial focus · Sunday
@@ -270,6 +304,12 @@ days:
     time: 90 min
     text: 'Complete a new P practice set without consulting solutions.'
     text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 28/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 28/31 de L’Investisseur intelligent.'
+
 completed: []
 ---
 

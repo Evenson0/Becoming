@@ -62,6 +62,10 @@ quests:
   - Protéger le sommeil pendant toute la semaine
   - Réduire ou déplacer les séances si elles nuisent à la préparation à l'examen
   - Reprendre la progression normale après l'examen
+- domain: writing
+  node: writing-reading-practice
+  task: 'Read portions 29–31 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
+  task_fr: 'Lire les portions 29 à 31 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
 days:
 - date: 2026-12-28
   weekday: monday
@@ -73,6 +77,11 @@ days:
     time: 60–90 min
     text: 'Solve one P practice set: Timed mixed practice.'
     text_fr: 'Résoudre une série P : Exercices mixtes chronométrés.'
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 29/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 29/31 de L’Investisseur intelligent.'
 - date: 2026-12-29
   weekday: tuesday
   title: Actuarial focus · Tuesday
@@ -88,6 +97,11 @@ days:
     time: 20–30 min
     text: Clean existing ANAM notes only if the P work is complete.
     text_fr: Nettoyer les notes ANAM existantes uniquement si le travail P prévu est terminé.
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 30/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 30/31 de L’Investisseur intelligent.'
 - date: 2026-12-30
   weekday: wednesday
   title: Actuarial focus · Wednesday
@@ -103,6 +117,11 @@ days:
     time: 30 min
     text: 'Complete a new P practice set without consulting solutions.'
     text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 31/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 31/31 de L’Investisseur intelligent.'
 - date: 2026-12-31
   weekday: thursday
   title: Actuarial focus · Thursday

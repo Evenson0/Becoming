@@ -82,19 +82,13 @@ quests:
   task: 'Read Adieu from November 30 to December 6: one seventh of the story each day.
 
     '
-  task_fr: 'Lire Adieu du 2 au 6 décembre : un septième du récit par jour.
+  task_fr: 'Lire Adieu du 30 novembre au 6 décembre : un septième du récit par jour.
 
     '
 - domain: writing
   node: writing-reading-practice
-  task: 'Read portions 1–7 of 31 equal page portions of The Intelligent Investor. Start November 30 and finish December
-    2, including the commentary and appendices you intend to read.
-
-    '
-  task_fr: 'Lire les portions 1 à 7 sur 31 portions égales de L’Investisseur intelligent. Commencer le 30 novembre
-    et terminer le 2 décembre, commentaires et annexes à lire compris.
-
-    '
+  task: 'Read portions 1–7 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
+  task_fr: 'Lire les portions 1 à 7 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
 days:
 - date: 2026-11-30
   weekday: monday
@@ -126,14 +120,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 1/31 of The Intelligent Investor; cumulative target 1/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 1/31 de L’Investisseur intelligent ; cible cumulée 1/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 1/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 1/31 de L’Investisseur intelligent.'
 - date: 2026-12-01
   weekday: tuesday
   title: Probability foundations
@@ -161,14 +149,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 2/31 of The Intelligent Investor; cumulative target 2/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 2/31 de L’Investisseur intelligent ; cible cumulée 2/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 2/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 2/31 de L’Investisseur intelligent.'
 - date: 2026-12-02
   weekday: wednesday
   title: Conditional probability
@@ -196,14 +178,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 3/31 of The Intelligent Investor; cumulative target 3/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 3/31 de L’Investisseur intelligent ; cible cumulée 3/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 3/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 3/31 de L’Investisseur intelligent.'
 - date: 2026-12-03
   weekday: thursday
   title: Produce something
@@ -235,14 +211,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 4/31 of The Intelligent Investor; cumulative target 4/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 4/31 de L’Investisseur intelligent ; cible cumulée 4/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 4/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 4/31 de L’Investisseur intelligent.'
 - date: 2026-12-04
   weekday: friday
   title: Connect the concepts
@@ -270,14 +240,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 5/31 of The Intelligent Investor; cumulative target 5/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 5/31 de L’Investisseur intelligent ; cible cumulée 5/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 5/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 5/31 de L’Investisseur intelligent.'
 - date: 2026-12-05
   weekday: saturday
   title: Optional day — no catch-up debt
@@ -308,14 +272,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Optional, only if available; no catch-up required. Read portion 6/31 of The Intelligent Investor; cumulative
-      target 6/31 of the chosen page range. Keep notes brief.
-
-      '
-    text_fr: 'Facultatif, selon la disponibilité ; aucun rattrapage requis. Lire la portion 6/31 de L’Investisseur
-      intelligent ; cible cumulée 6/31 de la plage de pages choisie. Garder les notes brèves.
-
-      '
+    text: 'Read portion 6/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 6/31 de L’Investisseur intelligent.'
 - date: 2026-12-06
   weekday: sunday
   title: Complete the week
@@ -356,14 +314,9 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 7/31 of The Intelligent Investor; cumulative target 7/31 of the chosen page range. Keep
-      notes brief.
+    text: 'Read portion 7/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 7/31 de L’Investisseur intelligent.'
 
-      '
-    text_fr: 'Lire la portion 7/31 de L’Investisseur intelligent ; cible cumulée 7/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
 completed: []
 ---
 

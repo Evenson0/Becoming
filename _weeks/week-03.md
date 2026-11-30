@@ -92,16 +92,8 @@ quests:
   - Ajustements faits uniquement s'ils sont réellement nécessaires
 - domain: writing
   node: writing-reading-practice
-  task: 'Read portions 29–31 of 31 equal page portions of The Intelligent Investor. Start November 2 and finish
-    December 2, including the commentary and appendices you intend to read. Divide the chosen page range into 31;
-    take brief notes within the reading session.
-
-    '
-  task_fr: 'Lire les portions 29 à 31 sur 31 portions égales de L’Investisseur intelligent. Commencer le 2 novembre
-    et terminer le 2 décembre, commentaires et annexes à lire compris. Diviser la plage de pages choisie par 31
-    ; intégrer les notes brèves à la lecture.
-
-    '
+  task: 'Read portions 15–21 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
+  task_fr: 'Lire les portions 15 à 21 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
 days:
 - date: 2026-12-14
   weekday: monday
@@ -125,14 +117,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 29/31 of The Intelligent Investor; cumulative target 29/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 29/31 de L’Investisseur intelligent ; cible cumulée 29/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 15/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 15/31 de L’Investisseur intelligent.'
 - date: 2026-12-15
   weekday: tuesday
   title: Actuarial focus · Tuesday
@@ -151,14 +137,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 30/31 of The Intelligent Investor; cumulative target 30/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 30/31 de L’Investisseur intelligent ; cible cumulée 30/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 16/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 16/31 de L’Investisseur intelligent.'
 - date: 2026-12-16
   weekday: wednesday
   title: Actuarial focus · Wednesday
@@ -177,14 +157,8 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 31/31 of The Intelligent Investor; cumulative target 31/31 of the chosen page range. Keep
-      notes brief.
-
-      '
-    text_fr: 'Lire la portion 31/31 de L’Investisseur intelligent ; cible cumulée 31/31 de la plage de pages choisie.
-      Garder les notes brèves.
-
-      '
+    text: 'Read portion 17/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 17/31 de L’Investisseur intelligent.'
 - date: 2026-12-17
   weekday: thursday
   title: Actuarial focus · Thursday
@@ -209,6 +183,11 @@ days:
     time: 30–45 min
     text: Study several basic Lean tactics through small examples.
     text_fr: Étudier plusieurs tactiques Lean de base à travers de petits exemples.
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 18/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 18/31 de L’Investisseur intelligent.'
 - date: 2026-12-18
   weekday: friday
   title: Actuarial focus · Friday
@@ -228,6 +207,11 @@ days:
     text_fr: 'Rédiger le résumé technique sur l''ajustement, la comparaison, les résidus et la stabilité.
 
       '
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 19/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 19/31 de L’Investisseur intelligent.'
 - date: 2026-12-19
   weekday: saturday
   title: Actuarial focus · Saturday
@@ -247,6 +231,11 @@ days:
     text_fr: 'Compléter une conversation en anglais et expliquer clairement un concept probabiliste ou actuariel.
 
       '
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 20/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 20/31 de L’Investisseur intelligent.'
 - date: 2026-12-20
   weekday: sunday
   title: Actuarial focus · Sunday
@@ -279,6 +268,12 @@ days:
   - time: 15–20 min
     text: 'Choose the next three actions in the plan.'
     text_fr: 'Choisir les trois prochaines actions dans le planning.'
+  - domain: writing
+    node: writing-reading-practice
+    time: According to edition / Selon édition
+    text: 'Read portion 21/31 of The Intelligent Investor.'
+    text_fr: 'Lire la portion 21/31 de L’Investisseur intelligent.'
+
 completed: []
 ---
 

@@ -33,7 +33,7 @@ quests:
   - Summarize performance versus fairness trade-offs
   - Connect the paper to prior GLM work
   - Connect the paper to flexible models and ANAM
-  - Collect at least ten questions from the twelve-week research work
+  - Collect at least ten questions from the eight-week research work
   - Separate clarification questions from research questions
   - Select the three most promising questions for future investigation
   completion_fr:
@@ -44,7 +44,7 @@ quests:
   - Résumer les compromis entre performance et équité
   - Relier l'article au travail précédent sur les GLM
   - Relier l'article aux modèles flexibles et à ANAM
-  - Rassembler au moins dix questions issues des douze semaines de recherche
+  - Rassembler au moins dix questions issues des huit semaines de recherche
   - Distinguer les questions de clarification des véritables questions de recherche
   - Sélectionner les trois questions les plus prometteuses pour la suite
 - domain: writing
@@ -175,9 +175,9 @@ days:
   - domain: research
     node: research-actuarial-calibration-fairness
     time: 60 min
-    text: Review the twelve weeks of pricing research, collect at least ten research questions, and select the three
+    text: Review the eight weeks of pricing research, collect at least ten research questions, and select the three
       strongest candidates for the next phase.
-    text_fr: Revoir les douze semaines de recherche en tarification, rassembler au moins dix questions de recherche
+    text_fr: Revoir les huit semaines de recherche en tarification, rassembler au moins dix questions de recherche
       et sélectionner les trois meilleures pour la prochaine phase.
   - domain: lean
     node: lean-contribution-discussion
