@@ -58,8 +58,8 @@ quests:
   task_fr: Compléter une conversation en anglais structurée comme une réunion professionnelle.
 - domain: physical
   node: physical-training-consistency
-  task: Continue the normal physical protocol while balancing P preparation and recovery.
-  task_fr: Poursuivre le protocole physique normal en équilibrant préparation P et récupération.
+  task: Continue the normal physical protocol while allowing adequate recovery.
+  task_fr: Poursuivre le protocole physique normal en préservant la récupération.
   completion:
   - Maintain normal morning routine
   - Maintain normal strength schedule
@@ -79,8 +79,8 @@ days:
   title_fr: Priorité du jour · Lundi
   tasks:
   - time: 15 min
-    text: Define the main P objective for the period leading to the January 16 exam.
-    text_fr: Définir l'objectif principal P pour la période menant à l'examen du 16 janvier.
+    text: Define the main research objective for this week.
+    text_fr: Définir le principal objectif de recherche de la semaine.
 - date: 2027-02-09
   weekday: tuesday
   title: Daily focus · Tuesday

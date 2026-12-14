@@ -14,15 +14,14 @@ maintenance:
 quests:
 - domain: research
   node: research-actuarial-anam
-  task: Keep ANAM research alive only through light reading or note cleanup if P preparation is on schedule.
-  task_fr: Maintenir la recherche ANAM uniquement par une lecture légère ou le nettoyage de notes si la préparation
-    de P est à jour.
+  task: Continue ANAM research through light reading and note cleanup.
+  task_fr: Poursuivre la recherche ANAM par une lecture et la mise à jour des notes.
   completion:
-  - No research work competes with P preparation
+  - Keep the workload sustainable
   - Existing ANAM notes remain organized
   - Optional light reading completed if energy permits
   completion_fr:
-  - Aucun travail de recherche ne concurrence la préparation de P
+  - Maintenir une charge de travail durable
   - Les notes ANAM existantes restent organisées
   - Une lecture légère facultative est faite si l'énergie le permet
 - domain: english
@@ -32,23 +31,22 @@ quests:
     d'étude.
 - domain: physical
   node: physical-training-consistency
-  task: Maintain the physical routine while prioritizing sleep, recovery, and exam readiness over training volume.
-  task_fr: Maintenir la routine physique tout en donnant priorité au sommeil, à la récupération et à la préparation
-    à l'examen plutôt qu'au volume d'entraînement.
+  task: Maintain the physical routine while prioritizing sleep and recovery over training volume.
+  task_fr: Maintenir la routine physique tout en donnant priorité au sommeil et à la récupération plutôt qu'au volume d'entraînement.
   completion:
   - Maintain basic morning and evening routines
   - Continue normal daily movement when practical
   - Avoid unnecessary increases in training volume
   - Protect sleep throughout the week
-  - Reduce or move sessions if they interfere with exam readiness
-  - Resume the normal progression after the examination
+  - Reduce or move sessions if recovery is insufficient
+  - Resume the normal progression when recovered
   completion_fr:
   - Maintenir les routines de base du matin et du soir
   - Poursuivre le mouvement quotidien normal lorsque raisonnable
   - Éviter toute augmentation inutile du volume d'entraînement
   - Protéger le sommeil pendant toute la semaine
-  - Réduire ou déplacer les séances si elles nuisent à la préparation à l'examen
-  - Reprendre la progression normale après l'examen
+  - Réduire ou déplacer les séances si la récupération est insuffisante
+  - Reprendre la progression normale lorsque la récupération le permet
 - domain: writing
   node: writing-reading-practice
   task: 'Read portions 29–31 of 31 equal page portions of The Intelligent Investor. Finish the book on February 3, 2027.'
@@ -72,8 +70,8 @@ days:
   - domain: research
     node: research-actuarial-anam
     time: 20–30 min
-    text: Clean existing ANAM notes only if the P work is complete.
-    text_fr: Nettoyer les notes ANAM existantes uniquement si le travail P prévu est terminé.
+    text: Organize existing ANAM notes.
+    text_fr: Organiser les notes ANAM existantes.
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition

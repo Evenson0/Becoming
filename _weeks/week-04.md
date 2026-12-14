@@ -53,11 +53,11 @@ quests:
 - domain: writing
   node: writing-reading-practice
   task: 'Optional: Revisit selected passages of the selected literary book; if unfinished, continue without a catch-up
-    quota while keeping P primary.
+    quota.
 
     '
   task_fr: 'Facultatif : Revenir sur quelques passages du livre choisi ; si le livre est inachevé, poursuivre sans
-    quota de rattrapage en gardant P prioritaire.
+    quota de rattrapage.
 
     '
 - domain: lean
@@ -80,9 +80,8 @@ quests:
     '
 - domain: physical
   node: physical-training-consistency
-  task: Continue the current physical protocol without increasing training volume as Exam P approaches.
-  task_fr: Poursuivre le protocole physique actuel sans augmenter le volume d'entraînement à l'approche de l'examen
-    P.
+  task: Continue the current physical protocol without increasing training volume.
+  task_fr: Poursuivre le protocole physique actuel sans augmenter le volume d'entraînement.
   completion:
   - Morning routine followed consistently
   - Strength schedule followed
@@ -110,22 +109,22 @@ days:
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 30–45 min
-    text: 'Optional, only if P preparation is on schedule: Read Goldburd pages 86–91 and identify the remaining
+    text: 'Optional: Read Goldburd pages 86–91 and identify the remaining
       concepts needed for the reproduction.
 
       '
-    text_fr: 'Facultatif, uniquement si la préparation P est à jour : Lire les pages 86 à 91 de Goldburd et identifier
+    text_fr: 'Facultatif : Lire les pages 86 à 91 de Goldburd et identifier
       les derniers concepts nécessaires à la reproduction.
 
       '
   - domain: writing
     node: writing-reading-practice
     time: 25–30 min
-    text: 'Optional, only if P preparation is on schedule: Revisit a passage already read in the selected literary
+    text: 'Optional: Revisit a passage already read in the selected literary
       book, or continue if unfinished.
 
       '
-    text_fr: 'Facultatif, uniquement si la préparation P est à jour : Revenir sur un passage déjà lu du livre choisi,
+    text_fr: 'Facultatif : Revenir sur un passage déjà lu du livre choisi,
       ou poursuivre si le livre n’est pas terminé.
 
       '
@@ -142,21 +141,21 @@ days:
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 30–45 min
-    text: 'Optional, only if P preparation is on schedule: Read Goldburd pages 92–97 and update the reproduction
+    text: 'Optional: Read Goldburd pages 92–97 and update the reproduction
       plan.
 
       '
-    text_fr: 'Facultatif, uniquement si la préparation P est à jour : Lire les pages 92 à 97 de Goldburd et mettre
+    text_fr: 'Facultatif : Lire les pages 92 à 97 de Goldburd et mettre
       à jour le plan de reproduction.
 
       '
   - domain: writing
     node: writing-reading-practice
     time: 25–30 min
-    text: 'Optional, only if P preparation is on schedule: Continue literary reading.
+    text: 'Optional: Continue literary reading.
 
       '
-    text_fr: 'Facultatif, uniquement si la préparation P est à jour : Poursuivre la lecture littéraire.
+    text_fr: 'Facultatif : Poursuivre la lecture littéraire.
 
       '
   - domain: writing
@@ -172,11 +171,11 @@ days:
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 20–30 min
-    text: 'Optional, only if P preparation is on schedule: Finalize the dataset, target, and predictors for the
+    text: 'Optional: Finalize the dataset, target, and predictors for the
       GLM reproduction.
 
       '
-    text_fr: 'Facultatif, uniquement si la préparation P est à jour : Finaliser les données, la variable cible et
+    text_fr: 'Facultatif : Finaliser les données, la variable cible et
       les prédicteurs de la reproduction GLM.
 
       '
@@ -193,21 +192,21 @@ days:
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 60–75 min
-    text: 'Optional, only if P preparation is on schedule: Read Goldburd pages 98–104, build the preprocessing pipeline,
+    text: 'Optional: Read Goldburd pages 98–104, build the preprocessing pipeline,
       and fit the baseline GLM.
 
       '
-    text_fr: 'Facultatif, uniquement si la préparation P est à jour : Lire les pages 98 à 104 de Goldburd, construire
+    text_fr: 'Facultatif : Lire les pages 98 à 104 de Goldburd, construire
       le pipeline de prétraitement et ajuster le GLM de référence.
 
       '
   - domain: lean
     node: lean-mathematics-in-lean
     time: 30–45 min
-    text: 'Optional, only if P preparation is on schedule: Begin Mathematics in Lean Chapter 2.
+    text: 'Optional: Begin Mathematics in Lean Chapter 2.
 
       '
-    text_fr: 'Facultatif, uniquement si la préparation P est à jour : Commencer le chapitre 2 de Mathematics in
+    text_fr: 'Facultatif : Commencer le chapitre 2 de Mathematics in
       Lean.
 
       '
@@ -224,10 +223,10 @@ days:
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 45–60 min
-    text: 'Optional, only if P preparation is on schedule: Produce basic diagnostics and begin model validation.
+    text: 'Optional: Produce basic diagnostics and begin model validation.
 
       '
-    text_fr: 'Facultatif, uniquement si la préparation P est à jour : Produire les diagnostics de base et commencer
+    text_fr: 'Facultatif : Produire les diagnostics de base et commencer
       la validation du modèle.
 
       '
