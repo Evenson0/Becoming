@@ -1,13 +1,12 @@
 ---
-title: Continuous Random Variables · Building an Insurance GLM
-title_fr: Variables aléatoires continues · Construction d'un GLM d'assurance
-cycle: foundations-01
+title: Building an Insurance GLM
+title_fr: Construction d’un GLM d’assurance
+cycle: foundations-2027-01
 cycle_week: 2
-start_date: 2026-12-07
-end_date: 2026-12-13
+start_date: 2027-01-11
+end_date: 2027-01-17
 status: planned
 active:
-- actuarial-exam-1
 - research-actuarial-glm-workflow
 - physical-training-consistency
 maintenance:
@@ -18,18 +17,6 @@ user_inputs:
   literary_book: Facino Cane
   finance_book: The Intelligent Investor
 quests:
-- domain: actuarial
-  node: actuarial-exam-1
-  task: 'Complete P practice sets: Continuous random variables, densities, distribution functions, uniform, exponential and normal distributions.'
-  task_fr: 'Résoudre des séries P : Variables aléatoires continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
-  completion:
-  - Complete focused and cumulative practice
-
-
-  completion_fr:
-  - Compléter des exercices ciblés et cumulatifs
-
-
 - domain: research
   node: research-actuarial-glm-workflow
   task: 'Read Goldburd pages 31–42 and design the workflow for a future public-data insurance GLM reproduction.
@@ -107,23 +94,18 @@ quests:
   - Problèmes de récupération notés s'ils apparaissent
 - domain: writing
   node: writing-reading-practice
-  task: 'Read portions 8–14 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
-  task_fr: 'Lire les portions 8 à 14 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
+  task: 'Read portions 8–14 of 31 equal page portions of The Intelligent Investor. Finish the book on February 3, 2027.'
+  task_fr: 'Lire les portions 8 à 14 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 3 février 2027.'
 - domain: writing
   node: writing-reading-practice
   task: Read Facino Cane during the week, dividing the book into seven daily portions.
   task_fr: Lire Facino Cane pendant la semaine, en répartissant le livre en sept portions quotidiennes.
 days:
-- date: 2026-12-07
+- date: 2027-01-11
   weekday: monday
-  title: Actuarial focus · Monday
-  title_fr: Priorité actuarielle · Lundi
+  title: Daily focus · Monday
+  title_fr: Priorité du jour · Lundi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Continuous random variables, densities, distribution functions, uniform, exponential and normal distributions.'
-    text_fr: 'Résoudre une série P : Variables aléatoires continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 30–45 min
@@ -152,16 +134,11 @@ days:
     time: According to edition / Selon édition
     text: Read portion 1/7 of Facino Cane.
     text_fr: Lire la portion 1/7 de Facino Cane.
-- date: 2026-12-08
+- date: 2027-01-12
   weekday: tuesday
-  title: Actuarial focus · Tuesday
-  title_fr: Priorité actuarielle · Mardi
+  title: Daily focus · Tuesday
+  title_fr: Priorité du jour · Mardi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Continuous random variables, densities, distribution functions, uniform, exponential and normal distributions.'
-    text_fr: 'Résoudre une série P : Variables aléatoires continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 30–45 min
@@ -182,21 +159,11 @@ days:
     time: According to edition / Selon édition
     text: Read portion 2/7 of Facino Cane.
     text_fr: Lire la portion 2/7 de Facino Cane.
-- date: 2026-12-09
+- date: 2027-01-13
   weekday: wednesday
-  title: Actuarial focus · Wednesday
-  title_fr: Priorité actuarielle · Mercredi
+  title: Daily focus · Wednesday
+  title_fr: Priorité du jour · Mercredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: Complete a cumulative P set combining this week’s topic with earlier material.
-    text_fr: Faire une série P cumulative combinant le thème de la semaine et les acquis précédents.
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 30 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-literary-note
     time: 25–30 min
@@ -212,16 +179,11 @@ days:
     time: According to edition / Selon édition
     text: Read portion 3/7 of Facino Cane.
     text_fr: Lire la portion 3/7 de Facino Cane.
-- date: 2026-12-10
+- date: 2027-01-14
   weekday: thursday
-  title: Actuarial focus · Thursday
-  title_fr: Priorité actuarielle · Jeudi
+  title: Daily focus · Thursday
+  title_fr: Priorité du jour · Jeudi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Continuous random variables, densities, distribution functions, uniform, exponential and normal distributions.'
-    text_fr: 'Résoudre une série P : Variables aléatoires continues, densités, fonctions de répartition, lois uniforme, exponentielle et normale.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 45–60 min
@@ -246,16 +208,11 @@ days:
     time: According to edition / Selon édition
     text: Read portion 4/7 of Facino Cane.
     text_fr: Lire la portion 4/7 de Facino Cane.
-- date: 2026-12-11
+- date: 2027-01-15
   weekday: friday
-  title: Actuarial focus · Friday
-  title_fr: Priorité actuarielle · Vendredi
+  title: Daily focus · Friday
+  title_fr: Priorité du jour · Vendredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 45 min
@@ -280,16 +237,11 @@ days:
     time: According to edition / Selon édition
     text: Read portion 5/7 of Facino Cane.
     text_fr: Lire la portion 5/7 de Facino Cane.
-- date: 2026-12-12
+- date: 2027-01-16
   weekday: saturday
-  title: Actuarial focus · Saturday
-  title_fr: Priorité actuarielle · Samedi
+  title: Daily focus · Saturday
+  title_fr: Priorité du jour · Samedi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 75–90 min
-    text: 'Complete a timed mixed P set.'
-    text_fr: 'Faire une série P mixte chronométrée.'
   - domain: english
     node: english-conversation-practice
     time: 60 min
@@ -309,16 +261,11 @@ days:
     time: According to edition / Selon édition
     text: Read portion 6/7 of Facino Cane.
     text_fr: Lire la portion 6/7 de Facino Cane.
-- date: 2026-12-13
+- date: 2027-01-17
   weekday: sunday
-  title: Actuarial focus · Sunday
-  title_fr: Priorité actuarielle · Dimanche
+  title: Daily focus · Sunday
+  title_fr: Priorité du jour · Dimanche
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-workflow
     time: 45–60 min

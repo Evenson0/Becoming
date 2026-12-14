@@ -1,13 +1,12 @@
 ---
-title: Exam P · January 16 · Explainability in P&C Pricing
-title_fr: Examen P · 16 janvier · Explicabilité en tarification IARD
-cycle: foundations-01
+title: Explainability in P&C Pricing
+title_fr: Explicabilité en tarification IARD
+cycle: foundations-2027-01
 cycle_week: 7
-start_date: 2027-01-11
-end_date: 2027-01-17
+start_date: 2027-02-15
+end_date: 2027-02-21
 status: planned
 active:
-- actuarial-exam-1
 - research-program-interpretability
 - physical-training-consistency
 maintenance:
@@ -15,10 +14,6 @@ maintenance:
 - lean-guidelines
 - writing-literary-essay
 quests:
-- domain: actuarial
-  node: actuarial-exam-1
-  task: 'Sit Exam P on January 16, 2027.'
-  task_fr: 'Passer l’examen P le 16 janvier 2027.'
 - domain: research
   node: research-program-interpretability
   task: Read Kuo and Lupton on explainability in insurance pricing and compare their framework with GLM, flexible
@@ -62,8 +57,8 @@ quests:
     à des questions critiques.
 - domain: physical
   node: physical-training-consistency
-  task: Continue the normal physical protocol while preserving enough recovery for the final P review.
-  task_fr: Poursuivre le protocole physique normal tout en préservant suffisamment de récupération pour la révision finale de P.
+  task: Continue the normal physical protocol while preserving adequate recovery.
+  task_fr: Poursuivre le protocole physique normal tout en préservant suffisamment de récupération.
   completion:
   - Morning routine followed
   - Strength schedule followed
@@ -79,76 +74,51 @@ quests:
   - Récupération revue
   - Volume d'entraînement non augmenté inutilement
 days:
-- date: 2027-01-11
+- date: 2027-02-15
   weekday: monday
-  title: Actuarial focus · Monday
-  title_fr: Priorité actuarielle · Lundi
+  title: Daily focus · Monday
+  title_fr: Priorité du jour · Lundi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60 min
-    text: 'Complete a short P set; no new chapter.'
-    text_fr: 'Résoudre une courte série P sans nouveau chapitre.'
   - domain: research
     node: research-program-interpretability
     time: 30–45 min
     text: Begin Kuo and Lupton and identify the central explainability problem in insurance pricing.
     text_fr: Commencer Kuo et Lupton et identifier le problème central d'explicabilité en tarification d'assurance.
-- date: 2027-01-12
+- date: 2027-02-16
   weekday: tuesday
-  title: Actuarial focus · Tuesday
-  title_fr: Priorité actuarielle · Mardi
+  title: Daily focus · Tuesday
+  title_fr: Priorité du jour · Mardi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60 min
-    text: Complete one short mixed P set and review the solutions.
-    text_fr: Faire une courte série P mixte et revoir les solutions.
   - domain: writing
     node: writing-literary-essay
     time: 30 min
     text: Continue literary reading or revise the existing essay.
     text_fr: Poursuivre la lecture littéraire ou réviser l'essai existant.
-- date: 2027-01-13
+- date: 2027-02-17
   weekday: wednesday
-  title: Actuarial focus · Wednesday
-  title_fr: Priorité actuarielle · Mercredi
+  title: Daily focus · Wednesday
+  title_fr: Priorité du jour · Mercredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 45–60 min
-    text: 'Complete a short P set using syllabus formulas.'
-    text_fr: 'Résoudre une courte série P avec les formules du programme.'
   - domain: research
     node: research-program-interpretability
     time: 30–45 min
     text: Continue Kuo and Lupton and distinguish intrinsic from post-hoc explanations.
     text_fr: Poursuivre Kuo et Lupton et distinguer les explications intrinsèques des explications post-hoc.
-- date: 2027-01-14
+- date: 2027-02-18
   weekday: thursday
-  title: Actuarial focus · Thursday
-  title_fr: Priorité actuarielle · Jeudi
+  title: Daily focus · Thursday
+  title_fr: Priorité du jour · Jeudi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 30–45 min
-    text: Light P review; check appointment details, identification and travel arrangements.
-    text_fr: Révision P légère ; vérifier le rendez-vous, la pièce d’identité et le trajet.
   - domain: lean
     node: lean-guidelines
     time: 30–45 min
     text: Read the mathlib contribution guidelines and note the requirements for a small contribution.
     text_fr: Lire les règles de contribution à mathlib et noter les exigences pour une petite contribution.
-- date: 2027-01-15
+- date: 2027-02-19
   weekday: friday
-  title: Actuarial focus · Friday
-  title_fr: Priorité actuarielle · Vendredi
+  title: Daily focus · Friday
+  title_fr: Priorité du jour · Vendredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 20–30 min
-    text: Brief formula review, then rest; no mock exam or catch-up work.
-    text_fr: Bref rappel des formules, puis repos ; aucune simulation ni rattrapage.
   - domain: research
     node: research-program-interpretability
     time: 45–60 min
@@ -159,16 +129,11 @@ days:
     time: 30 min
     text: Continue the literary work without allowing it to displace P.
     text_fr: Poursuivre le travail littéraire sans lui permettre de prendre la place de P.
-- date: 2027-01-16
+- date: 2027-02-20
   weekday: saturday
-  title: Exam P
-  title_fr: Examen P
+  title: Daily focus
+  title_fr: Priorité du jour
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: Exam appointment / Rendez-vous d’examen
-    text: Sit Exam P on January 16, 2027.
-    text_fr: Passer l’examen P le 16 janvier 2027.
   - domain: english
     node: english-conversation-practice
     time: 60 min
@@ -176,16 +141,11 @@ days:
       respond to critical follow-up questions.
     text_fr: Facultatif, selon la disponibilité ; aucun rattrapage requis. Discuter de la recherche sur l'explicabilité
       en anglais et répondre à des questions critiques de suivi.
-- date: 2027-01-17
+- date: 2027-02-21
   weekday: sunday
-  title: Actuarial focus · Sunday
-  title_fr: Priorité actuarielle · Dimanche
+  title: Daily focus · Sunday
+  title_fr: Priorité du jour · Dimanche
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 15 min
-    text: Record a short P debrief without assuming a result.
-    text_fr: 'Consulter le résultat officiel de P lorsqu’il est disponible.'
   - domain: research
     node: research-program-interpretability
     time: 45–60 min

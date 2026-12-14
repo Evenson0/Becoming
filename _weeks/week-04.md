@@ -1,13 +1,12 @@
 ---
-title: Probability Consolidation · GLM Reproduction (Optional)
-title_fr: Consolidation des probabilités · Reproduction GLM (facultative)
-cycle: foundations-01
+title: GLM Reproduction
+title_fr: Reproduction GLM
+cycle: foundations-2027-01
 cycle_week: 4
-start_date: 2026-12-21
-end_date: 2026-12-27
+start_date: 2027-01-25
+end_date: 2027-01-31
 status: planned
 active:
-- actuarial-exam-1
 - research-actuarial-glm-reproduction
 - physical-training-consistency
 maintenance:
@@ -17,18 +16,6 @@ maintenance:
 user_inputs:
   literary_book: À choisir / To be selected
 quests:
-- domain: actuarial
-  node: actuarial-exam-1
-  task: 'Complete P practice sets: Mixed probability problems, solution selection and time management.'
-  task_fr: 'Résoudre des séries P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps.'
-  completion:
-  - Complete focused and cumulative practice
-
-
-  completion_fr:
-  - Compléter des exercices ciblés et cumulatifs
-
-
 - domain: research
   node: research-actuarial-glm-reproduction
   task: 'Optional: Finish Goldburd pages 86–104 and build the first complete reproducible version of the insurance
@@ -112,19 +99,14 @@ quests:
   - Aucune augmentation inutile du volume d'entraînement
 - domain: writing
   node: writing-reading-practice
-  task: 'Read portions 22–28 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
-  task_fr: 'Lire les portions 22 à 28 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
+  task: 'Read portions 22–28 of 31 equal page portions of The Intelligent Investor. Finish the book on February 3, 2027.'
+  task_fr: 'Lire les portions 22 à 28 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 3 février 2027.'
 days:
-- date: 2026-12-21
+- date: 2027-01-25
   weekday: monday
-  title: Actuarial focus · Monday
-  title_fr: Priorité actuarielle · Lundi
+  title: Daily focus · Monday
+  title_fr: Priorité du jour · Lundi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Mixed probability problems, solution selection and time management.'
-    text_fr: 'Résoudre une série P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 30–45 min
@@ -152,16 +134,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 22/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 22/31 de L’Investisseur intelligent.'
-- date: 2026-12-22
+- date: 2027-01-26
   weekday: tuesday
-  title: Actuarial focus · Tuesday
-  title_fr: Priorité actuarielle · Mardi
+  title: Daily focus · Tuesday
+  title_fr: Priorité du jour · Mardi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Mixed probability problems, solution selection and time management.'
-    text_fr: 'Résoudre une série P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 30–45 min
@@ -187,21 +164,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 23/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 23/31 de L’Investisseur intelligent.'
-- date: 2026-12-23
+- date: 2027-01-27
   weekday: wednesday
-  title: Actuarial focus · Wednesday
-  title_fr: Priorité actuarielle · Mercredi
+  title: Daily focus · Wednesday
+  title_fr: Priorité du jour · Mercredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: Complete a cumulative P set combining this week’s topic with earlier material.
-    text_fr: Faire une série P cumulative combinant le thème de la semaine et les acquis précédents.
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 30 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 20–30 min
@@ -218,16 +185,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 24/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 24/31 de L’Investisseur intelligent.'
-- date: 2026-12-24
+- date: 2027-01-28
   weekday: thursday
-  title: Actuarial focus · Thursday
-  title_fr: Priorité actuarielle · Jeudi
+  title: Daily focus · Thursday
+  title_fr: Priorité du jour · Jeudi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Mixed probability problems, solution selection and time management.'
-    text_fr: 'Résoudre une série P : Problèmes mixtes de probabilités, choix des méthodes et gestion du temps.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 60–75 min
@@ -254,16 +216,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 25/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 25/31 de L’Investisseur intelligent.'
-- date: 2026-12-25
+- date: 2027-01-29
   weekday: friday
-  title: Actuarial focus · Friday
-  title_fr: Priorité actuarielle · Vendredi
+  title: Daily focus · Friday
+  title_fr: Priorité du jour · Vendredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-reproduction
     time: 45–60 min
@@ -279,31 +236,21 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 26/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 26/31 de L’Investisseur intelligent.'
-- date: 2026-12-26
+- date: 2027-01-30
   weekday: saturday
-  title: Actuarial focus · Saturday
-  title_fr: Priorité actuarielle · Samedi
+  title: Daily focus · Saturday
+  title_fr: Priorité du jour · Samedi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 75–90 min
-    text: 'Complete a timed mixed P set.'
-    text_fr: 'Faire une série P mixte chronométrée.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
     text: 'Read portion 27/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 27/31 de L’Investisseur intelligent.'
-- date: 2026-12-27
+- date: 2027-01-31
   weekday: sunday
-  title: Actuarial focus · Sunday
-  title_fr: Priorité actuarielle · Dimanche
+  title: Daily focus · Sunday
+  title_fr: Priorité du jour · Dimanche
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition

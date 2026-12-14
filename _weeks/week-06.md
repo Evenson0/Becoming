@@ -1,13 +1,12 @@
 ---
-title: P Simulations · GLM, GAM, and ANAM
-title_fr: Simulations P · GLM, GAM et ANAM
-cycle: foundations-01
+title: GLM, GAM and ANAM
+title_fr: GLM, GAM et ANAM
+cycle: foundations-2027-01
 cycle_week: 6
-start_date: 2027-01-04
-end_date: 2027-01-10
+start_date: 2027-02-08
+end_date: 2027-02-14
 status: planned
 active:
-- actuarial-exam-1
 - research-pricing-flexible-models
 - physical-training-consistency
 maintenance:
@@ -15,18 +14,6 @@ maintenance:
 - lean-library-navigation
 - writing-literary-essay
 quests:
-- domain: actuarial
-  node: actuarial-exam-1
-  task: 'Complete P practice sets: Timed exam simulations and mixed practice.'
-  task_fr: 'Résoudre des séries P : Simulations d’examen et exercices mixtes chronométrés.'
-  completion:
-  - Complete focused and cumulative practice
-
-
-  completion_fr:
-  - Compléter des exercices ciblés et cumulatifs
-
-
 - domain: research
   node: research-pricing-flexible-models
   task: Build a small reproducible comparison between a GLM and a more flexible additive model, and include ANAM
@@ -86,59 +73,34 @@ quests:
   - Maintenir la routine normale du soir
 
 days:
-- date: 2027-01-04
+- date: 2027-02-08
   weekday: monday
-  title: Actuarial focus · Monday
-  title_fr: Priorité actuarielle · Lundi
+  title: Daily focus · Monday
+  title_fr: Priorité du jour · Lundi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Timed exam simulations and mixed practice.'
-    text_fr: 'Résoudre une série P : Simulations d’examen et exercices mixtes chronométrés.'
   - time: 15 min
     text: Define the main P objective for the period leading to the January 16 exam.
     text_fr: Définir l'objectif principal P pour la période menant à l'examen du 16 janvier.
-- date: 2027-01-05
+- date: 2027-02-09
   weekday: tuesday
-  title: Actuarial focus · Tuesday
-  title_fr: Priorité actuarielle · Mardi
-  tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Timed exam simulations and mixed practice.'
-    text_fr: 'Résoudre une série P : Simulations d’examen et exercices mixtes chronométrés.'
-- date: 2027-01-06
+  title: Daily focus · Tuesday
+  title_fr: Priorité du jour · Mardi
+  tasks: []
+- date: 2027-02-10
   weekday: wednesday
-  title: Actuarial focus · Wednesday
-  title_fr: Priorité actuarielle · Mercredi
+  title: Daily focus · Wednesday
+  title_fr: Priorité du jour · Mercredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: Complete a cumulative P set combining this week’s topic with earlier material.
-    text_fr: Faire une série P cumulative combinant le thème de la semaine et les acquis précédents.
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 30 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-literary-essay
     time: 30 min
     text: Continue the selected literary book or outline the literary essay if the book is finished.
     text_fr: Poursuivre le livre choisi ou préparer le plan de l'essai littéraire si le livre est terminé.
-- date: 2027-01-07
+- date: 2027-02-11
   weekday: thursday
-  title: Actuarial focus · Thursday
-  title_fr: Priorité actuarielle · Jeudi
+  title: Daily focus · Thursday
+  title_fr: Priorité du jour · Jeudi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Timed exam simulations and mixed practice.'
-    text_fr: 'Résoudre une série P : Simulations d’examen et exercices mixtes chronométrés.'
   - domain: research
     node: research-pricing-flexible-models
     time: 45–60 min
@@ -149,47 +111,31 @@ days:
     time: 30–45 min
     text: Practice finding useful lemmas in mathlib for one small proof.
     text_fr: S'entraîner à trouver des lemmes utiles dans mathlib pour une petite preuve.
-- date: 2027-01-08
+- date: 2027-02-12
   weekday: friday
-  title: Actuarial focus · Friday
-  title_fr: Priorité actuarielle · Vendredi
+  title: Daily focus · Friday
+  title_fr: Priorité du jour · Vendredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-pricing-flexible-models
     time: 45–60 min
     text: Fit one flexible additive model using the same dataset and target as the GLM.
     text_fr: Ajuster un modèle additif flexible avec le même jeu de données et la même cible que le GLM.
-- date: 2027-01-09
+- date: 2027-02-13
   weekday: saturday
-  title: Actuarial focus · Saturday
-  title_fr: Priorité actuarielle · Samedi
+  title: Daily focus · Saturday
+  title_fr: Priorité du jour · Samedi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: One full mock / Une simulation complète
-    text: 'Complete a full timed P mock exam.'
-    text_fr: Faire une simulation P complète chronométrée selon la durée et les règles de tes documents d’examen.
-      Réserver la correction au dimanche.
   - domain: english
     node: english-conversation-practice
     time: 60 min
     text: Complete an English conversation structured like a professional meeting.
     text_fr: Compléter une conversation en anglais structurée comme une réunion professionnelle.
-- date: 2027-01-10
+- date: 2027-02-14
   weekday: sunday
-  title: Actuarial focus · Sunday
-  title_fr: Priorité actuarielle · Dimanche
+  title: Daily focus · Sunday
+  title_fr: Priorité du jour · Dimanche
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-pricing-flexible-models
     time: 60 min

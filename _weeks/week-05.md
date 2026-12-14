@@ -1,30 +1,17 @@
 ---
-title: P Timed Practice · ANAM Maintenance
-title_fr: Pratique chronométrée P · Entretien ANAM
-cycle: foundations-01
+title: ANAM Exploration
+title_fr: Exploration ANAM
+cycle: foundations-2027-01
 cycle_week: 5
-start_date: 2026-12-28
-end_date: 2027-01-03
+start_date: 2027-02-01
+end_date: 2027-02-07
 status: planned
 active:
-- actuarial-exam-1
 - physical-training-consistency
 maintenance:
 - research-actuarial-anam
 - english-conversation-practice
 quests:
-- domain: actuarial
-  node: actuarial-exam-1
-  task: 'Complete P practice sets: Timed mixed practice.'
-  task_fr: 'Résoudre des séries P : Exercices mixtes chronométrés.'
-  completion:
-  - Complete focused and cumulative practice
-
-
-  completion_fr:
-  - Compléter des exercices ciblés et cumulatifs
-
-
 - domain: research
   node: research-actuarial-anam
   task: Keep ANAM research alive only through light reading or note cleanup if P preparation is on schedule.
@@ -64,34 +51,24 @@ quests:
   - Reprendre la progression normale après l'examen
 - domain: writing
   node: writing-reading-practice
-  task: 'Read portions 29–31 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
-  task_fr: 'Lire les portions 29 à 31 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
+  task: 'Read portions 29–31 of 31 equal page portions of The Intelligent Investor. Finish the book on February 3, 2027.'
+  task_fr: 'Lire les portions 29 à 31 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 3 février 2027.'
 days:
-- date: 2026-12-28
+- date: 2027-02-01
   weekday: monday
-  title: Actuarial focus · Monday
-  title_fr: Priorité actuarielle · Lundi
+  title: Daily focus · Monday
+  title_fr: Priorité du jour · Lundi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Timed mixed practice.'
-    text_fr: 'Résoudre une série P : Exercices mixtes chronométrés.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
     text: 'Read portion 29/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 29/31 de L’Investisseur intelligent.'
-- date: 2026-12-29
+- date: 2027-02-02
   weekday: tuesday
-  title: Actuarial focus · Tuesday
-  title_fr: Priorité actuarielle · Mardi
+  title: Daily focus · Tuesday
+  title_fr: Priorité du jour · Mardi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Timed mixed practice.'
-    text_fr: 'Résoudre une série P : Exercices mixtes chronométrés.'
   - domain: research
     node: research-actuarial-anam
     time: 20–30 min
@@ -102,62 +79,36 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 30/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 30/31 de L’Investisseur intelligent.'
-- date: 2026-12-30
+- date: 2027-02-03
   weekday: wednesday
-  title: Actuarial focus · Wednesday
-  title_fr: Priorité actuarielle · Mercredi
+  title: Daily focus · Wednesday
+  title_fr: Priorité du jour · Mercredi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: Complete a cumulative P set combining this week’s topic with earlier material.
-    text_fr: Faire une série P cumulative combinant le thème de la semaine et les acquis précédents.
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 30 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
     text: 'Read portion 31/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 31/31 de L’Investisseur intelligent.'
-- date: 2026-12-31
+- date: 2027-02-04
   weekday: thursday
-  title: Actuarial focus · Thursday
-  title_fr: Priorité actuarielle · Jeudi
+  title: Daily focus · Thursday
+  title_fr: Priorité du jour · Jeudi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: Timed mixed practice.'
-    text_fr: 'Résoudre une série P : Exercices mixtes chronométrés.'
   - domain: english
     node: english-conversation-practice
     time: 30–45 min
     text: Complete one light English conversation only if it feels restorative.
     text_fr: Compléter une conversation légère en anglais uniquement si elle est reposante.
-- date: 2027-01-01
+- date: 2027-02-05
   weekday: friday
-  title: Actuarial focus · Friday
-  title_fr: Priorité actuarielle · Vendredi
-  tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
-- date: 2027-01-02
+  title: Daily focus · Friday
+  title_fr: Priorité du jour · Vendredi
+  tasks: []
+- date: 2027-02-06
   weekday: saturday
-  title: Actuarial focus · Saturday
-  title_fr: Priorité actuarielle · Samedi
+  title: Daily focus · Saturday
+  title_fr: Priorité du jour · Samedi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: One full mock / Une simulation complète
-    text: 'Complete a full timed P mock exam.'
-    text_fr: Faire une simulation P complète chronométrée selon la durée et les règles de tes documents d’examen.
-      Réserver la correction au dimanche.
   - domain: physical
     node: physical-training-consistency
     time: 10–20 min
@@ -166,16 +117,11 @@ days:
   - time: 10 min
     text: Stop studying early enough to protect sleep and recover.
     text_fr: Arrêter d'étudier suffisamment tôt pour préserver le sommeil et récupérer.
-- date: 2027-01-03
+- date: 2027-02-07
   weekday: sunday
-  title: Actuarial focus · Sunday
-  title_fr: Priorité actuarielle · Dimanche
+  title: Daily focus · Sunday
+  title_fr: Priorité du jour · Dimanche
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - time: 15–20 min
     text: 'Choose the next three actions in the plan.'
     text_fr: 'Choisir les trois prochaines actions dans le planning.'

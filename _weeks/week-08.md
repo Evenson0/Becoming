@@ -1,13 +1,12 @@
 ---
-title: P Next Steps · Fairness in P&C Pricing
-title_fr: Suite après P · Équité en tarification IARD
-cycle: foundations-01
+title: Fairness in P&C Pricing
+title_fr: Équité en tarification IARD
+cycle: foundations-2027-01
 cycle_week: 8
-start_date: 2027-01-18
-end_date: 2027-01-24
+start_date: 2027-02-22
+end_date: 2027-02-28
 status: planned
 active:
-- actuarial-exam-1
 - research-actuarial-calibration-fairness
 - physical-training-consistency
 maintenance:
@@ -15,10 +14,6 @@ maintenance:
 - lean-contribution-discussion
 - writing-polished-essay
 quests:
-- domain: actuarial
-  node: actuarial-exam-1
-  task: 'Check the official Exam P result when available.'
-  task_fr: 'Consulter le résultat officiel de P lorsqu’il est disponible.'
 - domain: research
   node: research-actuarial-calibration-fairness
   task: Read one serious paper on performance, calibration, or fairness in non-life insurance pricing and use it
@@ -88,36 +83,31 @@ quests:
 
 
 days:
-- date: 2027-01-18
+- date: 2027-02-22
   weekday: monday
-  title: Actuarial focus · Monday
-  title_fr: Priorité actuarielle · Lundi
+  title: Daily focus · Monday
+  title_fr: Priorité du jour · Lundi
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 20 min
-    text: 'Check the official Exam P result when available.'
-    text_fr: 'Consulter le résultat officiel de P lorsqu’il est disponible.'
   - domain: research
     node: research-actuarial-calibration-fairness
     time: 30–45 min
     text: Select the fairness or calibration paper and read the introduction and research question.
     text_fr: Sélectionner l'article sur l'équité ou la calibration et lire l'introduction ainsi que la question
       de recherche.
-- date: 2027-01-19
+- date: 2027-02-23
   weekday: tuesday
-  title: Actuarial focus · Tuesday
-  title_fr: Priorité actuarielle · Mardi
+  title: Daily focus · Tuesday
+  title_fr: Priorité du jour · Mardi
   tasks:
   - domain: writing
     node: writing-polished-essay
     time: 30 min
     text: Continue or revise the literary essay if it is worth keeping.
     text_fr: Poursuivre ou réviser l'essai littéraire s'il mérite d'être conservé.
-- date: 2027-01-20
+- date: 2027-02-24
   weekday: wednesday
-  title: Actuarial focus · Wednesday
-  title_fr: Priorité actuarielle · Mercredi
+  title: Daily focus · Wednesday
+  title_fr: Priorité du jour · Mercredi
   tasks:
   - domain: research
     node: research-actuarial-calibration-fairness
@@ -125,20 +115,20 @@ days:
     text: Continue the selected paper and identify exactly how fairness or calibration is defined.
     text_fr: Poursuivre l'article sélectionné et identifier précisément comment l'équité ou la calibration y est
       définie.
-- date: 2027-01-21
+- date: 2027-02-25
   weekday: thursday
-  title: Actuarial focus · Thursday
-  title_fr: Priorité actuarielle · Jeudi
+  title: Daily focus · Thursday
+  title_fr: Priorité du jour · Jeudi
   tasks:
   - domain: lean
     node: lean-contribution-discussion
     time: 30–45 min
     text: 'Prepare a small Lean contribution that compiles and can be submitted.'
     text_fr: 'Préparer une petite contribution Lean qui compile et peut être soumise.'
-- date: 2027-01-22
+- date: 2027-02-26
   weekday: friday
-  title: Actuarial focus · Friday
-  title_fr: Priorité actuarielle · Vendredi
+  title: Daily focus · Friday
+  title_fr: Priorité du jour · Vendredi
   tasks:
   - domain: research
     node: research-actuarial-calibration-fairness
@@ -151,10 +141,10 @@ days:
     time: 30 min
     text: Finish the literary essay if the argument is now coherent; otherwise complete it privately.
     text_fr: Terminer l'essai littéraire si l'argument est maintenant cohérent ; sinon le compléter en privé.
-- date: 2027-01-23
+- date: 2027-02-27
   weekday: saturday
-  title: Actuarial focus · Saturday
-  title_fr: Priorité actuarielle · Samedi
+  title: Daily focus · Saturday
+  title_fr: Priorité du jour · Samedi
   tasks:
   - domain: english
     node: english-conversation-practice
@@ -162,16 +152,11 @@ days:
     text: Present the current P&C pricing research direction in English and defend the most promising research question.
     text_fr: Présenter en anglais la direction actuelle de recherche en tarification IARD et défendre la question
       de recherche la plus prometteuse.
-- date: 2027-01-24
+- date: 2027-02-28
   weekday: sunday
-  title: Actuarial focus · Sunday
-  title_fr: Priorité actuarielle · Dimanche
+  title: Daily focus · Sunday
+  title_fr: Priorité du jour · Dimanche
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 20 min
-    text: 'Check the official Exam P result when available.'
-    text_fr: 'Consulter le résultat officiel de P lorsqu’il est disponible.'
   - domain: research
     node: research-actuarial-calibration-fairness
     time: 60 min

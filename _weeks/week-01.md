@@ -1,13 +1,12 @@
 ---
-title: P Practice · Insurance GLM · Physical System
-title_fr: Pratique P · GLM en assurance · Système physique
-cycle: foundations-01
+title: Insurance GLM · Physical System
+title_fr: GLM en assurance · Système physique
+cycle: foundations-2027-01
 cycle_week: 1
-start_date: 2026-11-30
-end_date: 2026-12-06
+start_date: 2027-01-04
+end_date: 2027-01-10
 status: planned
 active:
-- actuarial-exam-1
 - research-actuarial-glm-tweedie
 - physical-process
 maintenance:
@@ -18,18 +17,6 @@ user_inputs:
   literary_book: "The Anarchist Banker — Fernando Pessoa"
   finance_book: The Intelligent Investor
 quests:
-- domain: actuarial
-  node: actuarial-exam-1
-  task: 'Complete P practice sets: General probability, counting, conditional probability and independence.'
-  task_fr: 'Résoudre des séries P : Probabilités générales, dénombrement, probabilités conditionnelles et indépendance.'
-  completion:
-  - Complete focused and cumulative practice
-
-
-  completion_fr:
-  - Compléter des exercices ciblés et cumulatifs
-
-
 - domain: research
   node: research-actuarial-glm-tweedie
   task: Read Goldburd pages 1–15 and write one page explaining the structure of an insurance GLM.
@@ -79,27 +66,22 @@ quests:
 
 - domain: writing
   node: writing-reading-practice
-  task: 'Read The Anarchist Banker by Fernando Pessoa from November 30 to December 6: one seventh of the story each day.
+  task: 'Read The Anarchist Banker by Fernando Pessoa from January 4 to January 10: one seventh of the story each day.
 
     '
-  task_fr: 'Lire Le Banquier anarchiste de Fernando Pessoa du 30 novembre au 6 décembre : un septième du récit par jour.
+  task_fr: 'Lire Le Banquier anarchiste de Fernando Pessoa du 4 janvier au 10 janvier : un septième du récit par jour.
 
     '
 - domain: writing
   node: writing-reading-practice
-  task: 'Read portions 1–7 of 31 equal page portions of The Intelligent Investor. Finish the book on December 30, 2026.'
-  task_fr: 'Lire les portions 1 à 7 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 30 décembre 2026.'
+  task: 'Read portions 1–7 of 31 equal page portions of The Intelligent Investor. Finish the book on February 3, 2027.'
+  task_fr: 'Lire les portions 1 à 7 sur 31 portions égales de L’Investisseur intelligent. Terminer le livre le 3 février 2027.'
 days:
-- date: 2026-11-30
+- date: 2027-01-04
   weekday: monday
   title: Establish the baseline
   title_fr: Établir le point de départ
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: General probability, counting, conditional probability and independence.'
-    text_fr: 'Résoudre une série P : Probabilités générales, dénombrement, probabilités conditionnelles et indépendance.'
   - domain: research
     node: research-actuarial-glm-tweedie
     time: 30–45 min
@@ -111,10 +93,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 1/7 of The Anarchist Banker. Target cumulative progress: 1/7 of the story; finish on December 6.
+    text: 'Read portion 1/7 of The Anarchist Banker. Target cumulative progress: 1/7 of the story; finish on January 10.
 
       '
-    text_fr: 'Lire la portion 1/7 du Banquier anarchiste. Cible cumulée : 1/7 du récit ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 1/7 du Banquier anarchiste. Cible cumulée : 1/7 du récit ; terminer le 10 janvier.
 
       '
   - domain: writing
@@ -122,16 +104,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 1/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 1/31 de L’Investisseur intelligent.'
-- date: 2026-12-01
+- date: 2027-01-05
   weekday: tuesday
   title: Probability foundations
   title_fr: Fondements de la probabilité
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: General probability, counting, conditional probability and independence.'
-    text_fr: 'Résoudre une série P : Probabilités générales, dénombrement, probabilités conditionnelles et indépendance.'
   - domain: research
     node: research-actuarial-glm-tweedie
     time: 30–45 min
@@ -140,10 +117,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 2/7 of The Anarchist Banker. Target cumulative progress: 2/7 of the story; finish on December 6.
+    text: 'Read portion 2/7 of The Anarchist Banker. Target cumulative progress: 2/7 of the story; finish on January 10.
 
       '
-    text_fr: 'Lire la portion 2/7 du Banquier anarchiste. Cible cumulée : 2/7 du récit ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 2/7 du Banquier anarchiste. Cible cumulée : 2/7 du récit ; terminer le 10 janvier.
 
       '
   - domain: writing
@@ -151,28 +128,18 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 2/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 2/31 de L’Investisseur intelligent.'
-- date: 2026-12-02
+- date: 2027-01-06
   weekday: wednesday
   title: Conditional probability
   title_fr: Probabilité conditionnelle
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: Complete a cumulative P set combining this week’s topic with earlier material.
-    text_fr: Faire une série P cumulative combinant le thème de la semaine et les acquis précédents.
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 30 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 3/7 of The Anarchist Banker. Target cumulative progress: 3/7 of the story; finish on December 6.
+    text: 'Read portion 3/7 of The Anarchist Banker. Target cumulative progress: 3/7 of the story; finish on January 10.
 
       '
-    text_fr: 'Lire la portion 3/7 du Banquier anarchiste. Cible cumulée : 3/7 du récit ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 3/7 du Banquier anarchiste. Cible cumulée : 3/7 du récit ; terminer le 10 janvier.
 
       '
   - domain: writing
@@ -180,16 +147,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 3/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 3/31 de L’Investisseur intelligent.'
-- date: 2026-12-03
+- date: 2027-01-07
   weekday: thursday
   title: Produce something
   title_fr: Produire quelque chose
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Solve one P practice set: General probability, counting, conditional probability and independence.'
-    text_fr: 'Résoudre une série P : Probabilités générales, dénombrement, probabilités conditionnelles et indépendance.'
   - domain: research
     node: research-actuarial-glm-tweedie
     time: 30–45 min
@@ -202,10 +164,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 4/7 of The Anarchist Banker. Target cumulative progress: 4/7 of the story; finish on December 6.
+    text: 'Read portion 4/7 of The Anarchist Banker. Target cumulative progress: 4/7 of the story; finish on January 10.
 
       '
-    text_fr: 'Lire la portion 4/7 du Banquier anarchiste. Cible cumulée : 4/7 du récit ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 4/7 du Banquier anarchiste. Cible cumulée : 4/7 du récit ; terminer le 10 janvier.
 
       '
   - domain: writing
@@ -213,16 +175,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 4/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 4/31 de L’Investisseur intelligent.'
-- date: 2026-12-04
+- date: 2027-01-08
   weekday: friday
   title: Connect the concepts
   title_fr: Relier les concepts
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 60–90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     node: research-actuarial-glm-tweedie
     time: 45–60 min
@@ -231,10 +188,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 5/7 of The Anarchist Banker. Target cumulative progress: 5/7 of the story; finish on December 6.
+    text: 'Read portion 5/7 of The Anarchist Banker. Target cumulative progress: 5/7 of the story; finish on January 10.
 
       '
-    text_fr: 'Lire la portion 5/7 du Banquier anarchiste. Cible cumulée : 5/7 du récit ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 5/7 du Banquier anarchiste. Cible cumulée : 5/7 du récit ; terminer le 10 janvier.
 
       '
   - domain: writing
@@ -242,16 +199,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 5/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 5/31 de L’Investisseur intelligent.'
-- date: 2026-12-05
+- date: 2027-01-09
   weekday: saturday
   title: Optional day — no catch-up debt
   title_fr: Journée facultative — sans dette de rattrapage
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 75–90 min
-    text: 'Optional: Complete a timed mixed P set.'
-    text_fr: 'Facultatif : Faire une série P mixte chronométrée.'
   - domain: english
     node: english-conversation-practice
     time: 60 min
@@ -262,11 +214,11 @@ days:
     node: writing-reading-practice
     time: According to edition / Selon édition
     text: 'Optional, only if available; no catch-up required. Read portion 6/7 of The Anarchist Banker. Target cumulative progress:
-      6/7 of the story; finish on December 6.
+      6/7 of the story; finish on January 10.
 
       '
     text_fr: 'Facultatif, selon la disponibilité ; aucun rattrapage requis. Lire la portion 6/7 du Banquier anarchiste. Cible
-      cumulée : 6/7 du récit ; terminer le 6 décembre.
+      cumulée : 6/7 du récit ; terminer le 10 janvier.
 
       '
   - domain: writing
@@ -274,16 +226,11 @@ days:
     time: According to edition / Selon édition
     text: 'Read portion 6/31 of The Intelligent Investor.'
     text_fr: 'Lire la portion 6/31 de L’Investisseur intelligent.'
-- date: 2026-12-06
+- date: 2027-01-10
   weekday: sunday
   title: Complete the week
   title_fr: Terminer la semaine
   tasks:
-  - domain: actuarial
-    node: actuarial-exam-1
-    time: 90 min
-    text: 'Complete a new P practice set without consulting solutions.'
-    text_fr: 'Résoudre une nouvelle série d’exercices P sans consulter les solutions.'
   - domain: research
     time: 45–60 min
     text: Complete FUN MOOC Machine Learning in Python session 2.
@@ -305,10 +252,10 @@ days:
   - domain: writing
     node: writing-reading-practice
     time: According to edition / Selon édition
-    text: 'Read portion 7/7 of The Anarchist Banker. Target cumulative progress: 7/7 of the story; finish on December 6.
+    text: 'Read portion 7/7 of The Anarchist Banker. Target cumulative progress: 7/7 of the story; finish on January 10.
 
       '
-    text_fr: 'Lire la portion 7/7 du Banquier anarchiste. Cible cumulée : 7/7 du récit ; terminer le 6 décembre.
+    text_fr: 'Lire la portion 7/7 du Banquier anarchiste. Cible cumulée : 7/7 du récit ; terminer le 10 janvier.
 
       '
   - domain: writing
